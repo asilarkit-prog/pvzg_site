@@ -1225,7 +1225,10 @@
 				"gumdrop_shooter",
 				"lollipop_lobber",
 				"jellybean_wall",
-				"sugarbloom"
+				"sugarbloom",
+				"bubblegum_bomb",
+				"caramel_mine",
+				"candy_corner"
 			],
 			"STARTINGLEVELS": [],
 			"LEVELS": []
@@ -1239,7 +1242,10 @@
 				"magma_pea",
 				"obsidian_nut",
 				"cinder_marigold",
-				"lava_melon"
+				"lava_melon",
+				"magma_snapdragon",
+				"cinder_squash",
+				"ember_puff"
 			],
 			"STARTINGLEVELS": [],
 			"LEVELS": []
@@ -1253,7 +1259,10 @@
 				"pearl_pea",
 				"coral_wall",
 				"anglerchomp",
-				"glowfin_lantern"
+				"glowfin_lantern",
+				"abyss_kelp",
+				"urchin_spike",
+				"eel_reed"
 			],
 			"STARTINGLEVELS": [],
 			"LEVELS": []

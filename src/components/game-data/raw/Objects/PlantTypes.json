@@ -2552,6 +2552,105 @@
 				"PlantBasedOn": "plantern",
 				"Properties": "RTID(glowfin_lantern@PlantProps)"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"bubblegum_bomb"
+			],
+			"objdata": {
+				"PlantBasedOn": "cherry_bomb",
+				"Properties": "RTID(bubblegum_bomb@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"caramel_mine"
+			],
+			"objdata": {
+				"PlantBasedOn": "potatomine",
+				"Properties": "RTID(caramel_mine@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"candy_corner"
+			],
+			"objdata": {
+				"PlantBasedOn": "kernelpult",
+				"Properties": "RTID(candy_corner@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"magma_snapdragon"
+			],
+			"objdata": {
+				"PlantBasedOn": "snapdragon",
+				"Properties": "RTID(magma_snapdragon@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"cinder_squash"
+			],
+			"objdata": {
+				"PlantBasedOn": "squash",
+				"Properties": "RTID(cinder_squash@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"ember_puff"
+			],
+			"objdata": {
+				"PlantBasedOn": "puffshroom",
+				"Properties": "RTID(ember_puff@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"abyss_kelp"
+			],
+			"objdata": {
+				"PlantBasedOn": "tanglekelp",
+				"Properties": "RTID(abyss_kelp@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"urchin_spike"
+			],
+			"objdata": {
+				"PlantBasedOn": "spikeweed",
+				"Properties": "RTID(urchin_spike@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"eel_reed"
+			],
+			"objdata": {
+				"PlantBasedOn": "lightningreed",
+				"Properties": "RTID(eel_reed@PlantProps)"
+			}
 		}
 	]
 }

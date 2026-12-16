@@ -212,7 +212,139 @@ export const plants = [
     },
     props: { SunCost: 25 }, palette: 'abyssPearl', mix: 0.55,
   },
+
+  {
+    codename: 'bubblegum_bomb', base: 'cherry_bomb', world: 'candyland',
+    name: { en: 'Bubblegum Bomb', zh: '泡泡糖炸弹' },
+    brief: { en: 'Pops in a sticky blast', zh: '黏糊糊地炸开' },
+    intro: {
+      en: 'Bubblegum Bombs blow up into a huge pink bubble, then pop. The cleanup is the zombies\' problem.',
+      zh: '泡泡糖炸弹会鼓成一个巨大的粉色泡泡，然后“啪”地炸开。善后是僵尸的事。',
+    },
+    chat: {
+      en: 'Bubblegum Bomb has been told not to chew with her mouth open. She does not have a mouth. She remains defiant.',
+      zh: '有人叫泡泡糖炸弹嚼东西时别张嘴。她根本没有嘴，但依然不服气。',
+    },
+    props: { SunCost: 150 }, palette: 'candy', mix: 0.65,
+  },
+  {
+    codename: 'caramel_mine', base: 'potatomine', world: 'candyland',
+    name: { en: 'Caramel Mine', zh: '焦糖地雷' },
+    brief: { en: 'Buried sticky trap', zh: '埋在地下的黏性陷阱' },
+    intro: {
+      en: 'Caramel Mines slowly harden underground until a zombie steps on one. Then it is mostly an apology and a loud bang.',
+      zh: '焦糖地雷在地下慢慢凝固，直到有僵尸一脚踩上来。接下来就是一声巨响，外加一句抱歉。',
+    },
+    chat: {
+      en: 'Caramel Mine spends most of his day underground thinking about dessert. This is also how he explodes.',
+      zh: '焦糖地雷大半天都埋在地下想甜点。他爆炸的时候也是这么想的。',
+    },
+    props: { SunCost: 25 }, palette: 'candyMint', mix: 0.6,
+  },
+  {
+    codename: 'candy_corner', base: 'kernelpult', world: 'candyland',
+    name: { en: 'Candy Corner', zh: '糖果角' },
+    brief: { en: 'Lobs candy corns and sticky gum', zh: '投掷糖玉米和黏糊糊的泡泡糖' },
+    intro: {
+      en: 'Candy Corners lob candy corns at zombies, then follow up with sticky bubblegum to hold them in place.',
+      zh: '糖果角向僵尸投出糖果玉米，接着再甩出黏糊糊的泡泡糖，把它们粘住。',
+    },
+    chat: {
+      en: 'Candy Corner considers the corns a snack and the gum a strategy. The zombies were not consulted.',
+      zh: '糖果角认为糖玉米是零食，泡泡糖是战术。僵尸们没有被征求意见。',
+    },
+    props: { SunCost: 100 }, palette: 'candy', mix: 0.55,
+  },
+
+  {
+    codename: 'magma_snapdragon', base: 'snapdragon', world: 'volcano',
+    name: { en: 'Magma Snapdragon', zh: '熔岩龙草' },
+    brief: { en: 'Breathes molten fire', zh: '喷吐熔融的火焰' },
+    intro: {
+      en: 'Magma Snapdragons breathe a short, furious burst of flame across several tiles. Keep marshmallows at a respectful distance.',
+      zh: '熔岩龙草会朝前方几格喷出一股短促而猛烈的火焰。棉花糖请保持敬意的距离。',
+    },
+    chat: {
+      en: 'Magma Snapdragon is unbothered by heat. He is bothered by being called “a very large match”.',
+      zh: '熔岩龙草不怕热，只怕被人叫作“一根特别大的火柴”。',
+    },
+    props: { SunCost: 225 }, palette: 'magma', mix: 0.65,
+  },
+  {
+    codename: 'cinder_squash', base: 'squash', world: 'volcano',
+    name: { en: 'Cinder Squash', zh: '余烬南瓜' },
+    brief: { en: 'Smashes zombies flat', zh: '把僵尸砸扁' },
+    intro: {
+      en: 'Cinder Squashes leap onto the first zombie to wander close. The ashes are mostly decorative.',
+      zh: '余烬南瓜会扑向第一个靠近的僵尸。身上的灰烬主要是装饰。',
+    },
+    chat: {
+      en: 'Cinder Squash keeps a list of every zombie he has flattened. It is a short list. It is also a very flat list.',
+      zh: '余烬南瓜记着每一个被他砸扁的僵尸。名单不长，而且每个都很扁。',
+    },
+    props: { SunCost: 50 }, palette: 'magmaAsh', mix: 0.65,
+  },
+  {
+    codename: 'ember_puff', base: 'puffshroom', world: 'volcano',
+    name: { en: 'Ember Puff', zh: '火星小喷菇' },
+    brief: { en: 'Free, tiny, glowing spores', zh: '免费的发光小孢子' },
+    intro: {
+      en: 'Ember Puffs spit tiny glowing spores at nearby zombies. They are small, cheap, and always slightly on fire.',
+      zh: '火星小喷菇朝附近的僵尸吐出发光的小孢子。个头小、不要钱，而且总有点着火。',
+    },
+    chat: {
+      en: 'Ember Puff would like everyone to know that “slightly on fire” is a vibe, not an emergency.',
+      zh: '火星小喷菇希望大家明白，“有点着火”是一种风格，不是紧急情况。',
+    },
+    props: { SunCost: 0 }, palette: 'magma', mix: 0.55,
+  },
+
+  {
+    codename: 'abyss_kelp', base: 'tanglekelp', world: 'deepsea',
+    name: { en: 'Abyss Kelp', zh: '深渊海带' },
+    brief: { en: 'Drags a zombie to the deep', zh: '把一只僵尸拖进深海' },
+    intro: {
+      en: 'Abyss Kelp lurks quietly until a zombie gets close, then pulls it under. Nobody has asked where it goes.',
+      zh: '深渊海带静静潜伏，等僵尸走近便把它拖入水下。没人问过它去了哪里。',
+    },
+    chat: {
+      en: 'Abyss Kelp knows exactly where the missing zombies go. He says it is “very nice, mostly dark”.',
+      zh: '深渊海带清楚失踪的僵尸去了哪儿。他说那里“很不错，就是有点黑”。',
+    },
+    props: { SunCost: 25 }, palette: 'abyss', mix: 0.6,
+  },
+  {
+    codename: 'urchin_spike', base: 'spikeweed', world: 'deepsea',
+    name: { en: 'Urchin Spike', zh: '海胆尖刺' },
+    brief: { en: 'Pricks everything that walks over', zh: '扎伤一切踩上来的东西' },
+    intro: {
+      en: 'Urchin Spikes sit flat on the lawn and wait. Anything that steps on them regrets it at length.',
+      zh: '海胆尖刺平铺在草地上等待。踩上来的东西都会后悔很久。',
+    },
+    chat: {
+      en: 'Urchin Spike is surprisingly gentle once you get to know him. Nobody has, because of the spikes.',
+      zh: '海胆尖刺其实很温柔，可惜因为那些刺，没人了解过他。',
+    },
+    props: { SunCost: 100 }, palette: 'abyssPearl', mix: 0.6,
+  },
+  {
+    codename: 'eel_reed', base: 'lightningreed', world: 'deepsea',
+    name: { en: 'Eel Reed', zh: '电鳗芦苇' },
+    brief: { en: 'Zaps zombies in chains', zh: '电击并连锁僵尸' },
+    intro: {
+      en: 'Eel Reeds crackle with deep-sea electricity that jumps from one zombie to the next. Please do not touch the water.',
+      zh: '电鳗芦苇噼啪作响，深海电流在僵尸之间跳跃。请勿触碰水面。',
+    },
+    chat: {
+      en: 'Eel Reed is a naturally shocking personality. She says the puns are not intentional.',
+      zh: '电鳗芦苇天生“电”力十足。她说这些双关绝不是故意的。',
+    },
+    props: { SunCost: 125 }, palette: 'abyss', mix: 0.6,
+  },
 ];
+
+// Codenames of custom plants that were renamed or removed. The build drops their leftover feature entries.
+export const retiredPlants = ['candycorn_pult'];
 
 // Zombies. `sprite` is the card art name (Zombie_<sprite>_0.webp). `props` overrides ZombieProps keys.
 export const zombies = [
