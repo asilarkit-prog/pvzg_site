@@ -15,6 +15,7 @@ import { getCardDecks } from '../card-deck-codec.mjs';
 import { stageOptions } from '../stage-registry.mjs';
 import { plantFeaturesJson as plantFeatures } from '../../game-data/plants';
 import { zombieFeaturesJson as zombieFeatures } from '../../game-data/zombies';
+import { isCustomPlant, isCustomZombie } from '../../game-data/custom-content';
 import { getAlmanacEntityPath } from '../../almanac-v2/almanac-routes';
 import { getGeneratorObjects } from '../authored-content-codec.mjs';
 import { SPECIAL_MODE_CLASSES, getSpecialBindings, localizeSpecialModule, createSpecialLevel } from '../special-mode-codec.mjs';
@@ -216,7 +217,7 @@ export function useLevelEditor() {
   });
 
   const globalPlantOptions = computed<AssetOption[]>(() =>
-    ((plantFeatures as { PLANTS: NamedFeature[]; }).PLANTS || []).map((plant) => ({
+    ((plantFeatures as { PLANTS: NamedFeature[]; }).PLANTS || []).filter((plant) => !isCustomPlant(plant.CODENAME)).map((plant) => ({
       kind: 'plant',
       code: plant.CODENAME,
       name: localName(plant),
@@ -226,7 +227,7 @@ export function useLevelEditor() {
   );
 
   const globalZombieOptions = computed<AssetOption[]>(() =>
-    ((zombieFeatures as { ZOMBIES: NamedFeature[]; }).ZOMBIES || []).map((zombie) => ({
+    ((zombieFeatures as { ZOMBIES: NamedFeature[]; }).ZOMBIES || []).filter((zombie) => !isCustomZombie(zombie.CODENAME)).map((zombie) => ({
       kind: 'zombie',
       code: zombie.CODENAME,
       name: localName(zombie),

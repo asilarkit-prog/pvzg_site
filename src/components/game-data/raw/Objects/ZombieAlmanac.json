@@ -12209,6 +12209,618 @@
 					"y": 1
 				}
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"candy_basic"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.25,
+						"SORT": {
+							"en": "Average",
+							"zh": "一般"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A zombie running on pure sugar. It is not faster, just more confident about it.",
+					"zh": "靠纯糖分运转的僵尸。并没有更快，只是更有自信。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Sugar Rush Zombie has had nine lollipops and a revelation. The revelation is brains.",
+					"zh": "糖分过载僵尸吃了九根棒棒糖，还有了个顿悟。顿悟的内容是脑子。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"candy_armor1"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Protected",
+							"zh": "加强"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Wears an oversized gumdrop as a helmet. It absorbs hits with a satisfying squish.",
+					"zh": "头戴一颗超大软糖当头盔，挨打时会发出一声令人满足的“噗叽”。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Gumdrop-head Zombie knows it is only a helmet. It is also, technically, lunch.",
+					"zh": "软糖头僵尸知道那只是头盔。严格来说，它也算午餐。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"candy_armor2"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.7,
+						"SORT": {
+							"en": "Hardened",
+							"zh": "强化"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Carries a hardened toffee pail on its head. Very durable, and very hard on the teeth.",
+					"zh": "头顶一只凝固的太妃糖桶。非常耐打，也非常伤牙。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Toffee-bucket Zombie loves the sound a good hit makes. “Crunch,” he calls it. “Bad news,” says the pail.",
+					"zh": "太妃糖桶僵尸喜欢被敲出的声响，他管那叫“嘎嘣”。那只桶则管它叫“坏消息”。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"candy_gargantuar"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.9,
+						"SORT": {
+							"en": "Great",
+							"zh": "巨大"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.6,
+						"SORT": {
+							"en": "Hungry",
+							"zh": "饥渴"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A giant gummy brute that smashes plants flat, then bounces back a little. Tough to put down.",
+					"zh": "一只巨大的软糖壮汉，把植物砸扁后还会弹回一点。很难放倒。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Damage",
+							"zh": "攻击"
+						},
+						"DESCRIPTION": {
+							"en": "crushes plants with pole",
+							"zh": "用电线杆摧毁植物"
+						}
+					},
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "throws imp when damaged",
+							"zh": "受重伤时丢出小鬼"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Gummy Gargantuar was assembled from four zombies and a candy mold. Nobody asked it how it feels.",
+					"zh": "软糖巨人僵尸由四只僵尸和一个糖果模具拼成。没人问过它感觉如何。"
+				},
+				"DisplayOffset": {
+					"x": 20,
+					"y": -60
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"magma_basic"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.25,
+						"SORT": {
+							"en": "Average",
+							"zh": "一般"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Smolders as it shuffles. It is mostly ash, and mostly unbothered.",
+					"zh": "一边走一边冒烟。主要成分是灰烬，而且基本不当回事。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Cinder Zombie leaves footprints that glow for a few seconds. He considers this branding.",
+					"zh": "余烬僵尸的脚印会亮上几秒。他认为这是品牌建设。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"magma_armor1"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Protected",
+							"zh": "加强"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A cone of cooled slag shields its head. It cracks, glows, and holds on a little longer than expected.",
+					"zh": "头上扣着一只冷却的熔渣锥帽，会开裂、发光，比预想的多撑一会儿。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Slag-cone Zombie was told the hat was “just a rock”. He has been wearing it ever since, out of spite.",
+					"zh": "熔渣锥帽僵尸被告知这顶帽子“不过是块石头”。他从此赌气一直戴着。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"magma_explorer"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.4,
+						"SORT": {
+							"en": "Solid",
+							"zh": "略强"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.6,
+						"SORT": {
+							"en": "Hungry",
+							"zh": "饥渴"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Carries a flaming torch that sets plants alight along the lane. Very proud of the torch.",
+					"zh": "举着火把，把一路上的植物点燃。对这支火把非常自豪。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Damage",
+							"zh": "攻击"
+						},
+						"DESCRIPTION": {
+							"en": "torch destroys a plant on contact",
+							"zh": "火把迅速烧毁接触到的植物"
+						}
+					},
+					{
+						"NAME": {
+							"en": "Weakness",
+							"zh": "弱点"
+						},
+						"DESCRIPTION": {
+							"en": "cold attacks extinguish torch",
+							"zh": "冰冻攻击能使火把熄灭"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Lava Walker Zombie walked across a lava field once. He tells everyone. Nobody has the heart to mention the boots.",
+					"zh": "踏岩行者僵尸曾走过一片熔岩地，逢人便讲。没人忍心提那双靴子的事。"
+				},
+				"DisplayOffset": {
+					"x": 20,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"magma_gargantuar"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.9,
+						"SORT": {
+							"en": "Great",
+							"zh": "巨大"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.6,
+						"SORT": {
+							"en": "Hungry",
+							"zh": "饥渴"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A hulking zombie fused with volcanic rock. It launches an Imp Mummy when damaged.",
+					"zh": "与火山岩融为一体的庞然巨人，受伤时会弹出一只小鬼木乃伊。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Damage",
+							"zh": "攻击"
+						},
+						"DESCRIPTION": {
+							"en": "crushes plants with sarcophagus",
+							"zh": "用石棺摧毁植物"
+						}
+					},
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "launches Imp Mummy when damaged",
+							"zh": "受重伤时丢出木乃伊小鬼"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Basalt Gargantuar has never been cold. It is one of the few things he is humble about.",
+					"zh": "玄武岩巨人僵尸从没觉得冷过。这是他为数不多愿意谦虚的事。"
+				},
+				"DisplayOffset": {
+					"x": 20,
+					"y": -60
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"deep_basic"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.25,
+						"SORT": {
+							"en": "Average",
+							"zh": "一般"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Dragged itself up from the ocean floor. Mostly seaweed, entirely determined.",
+					"zh": "从海底一路爬上来的僵尸。大半是海藻，意志却无比坚定。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Trench Zombie remembers the pressure down there fondly. Up here it is all light and noise and plants.",
+					"zh": "海沟僵尸怀念海底的压强。这上面又是光又是噪音，还有植物。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"deep_armor1"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Protected",
+							"zh": "加强"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A barnacle-crusted cone protects its head. It scrapes, it clings, and it is extremely salty.",
+					"zh": "头上扣着一只布满藤壶的锥帽，刮擦、附着，而且咸得要命。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Barnacle-cone Zombie is not sure which part is the hat and which is the barnacles. Neither are the barnacles.",
+					"zh": "藤壶锥帽僵尸分不清哪部分是帽子、哪部分是藤壶。藤壶们也分不清。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"deep_armor4"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.8,
+						"SORT": {
+							"en": "Machined",
+							"zh": "重甲"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A brass diving helmet makes it very hard to hurt. It sees little and hears less.",
+					"zh": "一顶黄铜潜水头盔让它极难受伤。它看不清也听不清。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Diving-helmet Zombie has been breathing his own breath since 1923. He recommends it.",
+					"zh": "潜水头盔僵尸从 1923 年起就一直在呼吸自己的气息。他对此大力推荐。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"deep_gargantuar"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.9,
+						"SORT": {
+							"en": "Great",
+							"zh": "巨大"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.6,
+						"SORT": {
+							"en": "Hungry",
+							"zh": "饥渴"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "A colossal zombie draped in anchor chain. It fires off a Pirate Imp when damaged.",
+					"zh": "披着锚链的巨型僵尸，受伤时会弹出一只海盗小鬼。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Damage",
+							"zh": "攻击"
+						},
+						"DESCRIPTION": {
+							"en": "crushes plants with shark",
+							"zh": "用鲨鱼摧毁植物"
+						}
+					},
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "fires off Pirate Imp when damaged",
+							"zh": "受重伤时射出海盗小鬼"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Leviathan Gargantuar is not the largest thing in the trench. He is the largest thing that can walk.",
+					"zh": "深渊巨人僵尸并不是海沟里最大的东西，却是最大的会走路的东西。"
+				},
+				"DisplayOffset": {
+					"x": 20,
+					"y": -60
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
 		}
 	]
 }

@@ -2420,6 +2420,138 @@
 				"PlantBasedOn": "zoybeanpod",
 				"Properties": "RTID(zoybeanpod@PlantProps)"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"gumdrop_shooter"
+			],
+			"objdata": {
+				"PlantBasedOn": "peashooter",
+				"Properties": "RTID(gumdrop_shooter@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"lollipop_lobber"
+			],
+			"objdata": {
+				"PlantBasedOn": "cabbagepult",
+				"Properties": "RTID(lollipop_lobber@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"jellybean_wall"
+			],
+			"objdata": {
+				"PlantBasedOn": "wallnut",
+				"Properties": "RTID(jellybean_wall@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"sugarbloom"
+			],
+			"objdata": {
+				"PlantBasedOn": "sunflower",
+				"Properties": "RTID(sugarbloom@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"magma_pea"
+			],
+			"objdata": {
+				"PlantBasedOn": "firepeashooter",
+				"Properties": "RTID(magma_pea@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"obsidian_nut"
+			],
+			"objdata": {
+				"PlantBasedOn": "tallnut",
+				"Properties": "RTID(obsidian_nut@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"cinder_marigold"
+			],
+			"objdata": {
+				"PlantBasedOn": "marigold",
+				"Properties": "RTID(cinder_marigold@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"lava_melon"
+			],
+			"objdata": {
+				"PlantBasedOn": "melonpult",
+				"Properties": "RTID(lava_melon@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"pearl_pea"
+			],
+			"objdata": {
+				"PlantBasedOn": "snowpea",
+				"Properties": "RTID(pearl_pea@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"coral_wall"
+			],
+			"objdata": {
+				"PlantBasedOn": "wallnut",
+				"Properties": "RTID(coral_wall@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"anglerchomp"
+			],
+			"objdata": {
+				"PlantBasedOn": "chomper",
+				"Properties": "RTID(anglerchomp@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
+				"glowfin_lantern"
+			],
+			"objdata": {
+				"PlantBasedOn": "plantern",
+				"Properties": "RTID(glowfin_lantern@PlantProps)"
+			}
 		}
 	]
 }

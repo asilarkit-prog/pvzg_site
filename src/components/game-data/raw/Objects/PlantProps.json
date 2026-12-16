@@ -6686,6 +6686,348 @@
 					"Plantfood": false
 				}
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"gumdrop_shooter"
+			],
+			"objdata": {
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PlantfoodPeaCount": 60,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 125,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"PeaType": "pea",
+				"PeaTypePlantfood": "pea",
+				"Family": "Peashooter",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"lollipop_lobber"
+			],
+			"objdata": {
+				"CabbageType": "cabbage",
+				"CabbageTypePlantfood": "cabbage_pf",
+				"ThrowInterval": 2.7,
+				"ThrowIntervalAdditional": 0.15,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 100,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Lobber",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"jellybean_wall"
+			],
+			"objdata": {
+				"CallsMirrorNutsOnDamaged": true,
+				"ArmorToughness": 4000,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 5000,
+				"Family": "Defence",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 3,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"sugarbloom"
+			],
+			"objdata": {
+				"PlantfoodTime": 3,
+				"SunValue": 50,
+				"ProduceInterval": 23.5,
+				"ProduceIntervalAdditional": 1.5,
+				"ProduceCountdownStart": 5,
+				"ProduceCountdownStartAdditional": 5,
+				"Cooldown": 5,
+				"CooldownFrom": 0,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Sun",
+				"MintProductionFactor": 2,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"magma_pea"
+			],
+			"objdata": {
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PeaType": "pea_flame_yellow",
+				"PlantfoodDuration": 5,
+				"PlantfoodDamageInterval": 0.25,
+				"PlantfoodDamagePerHit": 80,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 175,
+				"BeghouledCost": 2000,
+				"Toughness": 300,
+				"Family": "Fire",
+				"ImmuneToIceblock": true,
+				"FogLightRadius": 40,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"EvolutionRecipes": [
+					{
+						"Name": "mgp_evolution",
+						"ReadOthersCostume": true,
+						"OtherPlantType": "megagatling",
+						"TargetPlantType": "firepeashooter_mgp",
+						"MaxCount": 1
+					}
+				],
+				"WarmingRadius": {
+					"PulseInitialDelay": 0.5,
+					"PulseCooldown": 6,
+					"GridItemDamage": 200
+				},
+				"WarmingRadiusPlantfood": {
+					"PulseInitialDelay": 0.25,
+					"PulseCooldown": 1.5,
+					"GridItemDamage": 100
+				},
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"obsidian_nut"
+			],
+			"objdata": {
+				"CallsMirrorNutsOnDamaged": true,
+				"ArmorToughness": 6000,
+				"Cooldown": 20,
+				"CooldownFrom": 1,
+				"SunCost": 125,
+				"BeghouledCost": 1000,
+				"Toughness": 10400,
+				"Family": "Defence",
+				"HitRect": "RTID(TallnutHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 5,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"cinder_marigold"
+			],
+			"objdata": {
+				"PlantfoodTime": 1,
+				"ProduceInterval": 23.5,
+				"ProduceIntervalAdditional": 1.5,
+				"ProduceCountdownStart": 5,
+				"ProduceCountdownStartAdditional": 5,
+				"ChanceToTurn": 0.5,
+				"Cooldown": 10,
+				"CooldownFrom": 0.5,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Slow",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"lava_melon"
+			],
+			"objdata": {
+				"CabbageType": "melon",
+				"CabbageTypePlantfood": "melon_pf",
+				"ThrowInterval": 2.7,
+				"ThrowIntervalAdditional": 0.15,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 350,
+				"BeghouledCost": 2500,
+				"Toughness": 300,
+				"Family": "Lobber",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"pearl_pea"
+			],
+			"objdata": {
+				"PeaType": "pea_snow",
+				"PeaTypePlantfood": "pea_snow",
+				"PeaFreezeType": "pea_snow",
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PlantfoodPeaCount": 60,
+				"PlantfoodChillDuration": 5,
+				"PlantfoodFreezeDuration": 0,
+				"ChanceToFreeze": 0,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 175,
+				"BeghouledCost": 2500,
+				"Toughness": 300,
+				"Family": "Cold",
+				"ImmuneToIceblock": true,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"EvolutionRecipes": [
+					{
+						"Name": "mgp_evolution",
+						"ReadOthersCostume": true,
+						"OtherPlantType": "megagatling",
+						"TargetPlantType": "snowpea_mgp",
+						"MaxCount": 1
+					}
+				],
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"coral_wall"
+			],
+			"objdata": {
+				"CallsMirrorNutsOnDamaged": true,
+				"ArmorToughness": 4000,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 4600,
+				"Family": "Defence",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 3,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"anglerchomp"
+			],
+			"objdata": {
+				"MaxContainZombieCount": 2,
+				"ChewTimePerZombie": 17,
+				"PlantfoodPullDuration": 3,
+				"PlantfoodPushDuration": 3,
+				"PlantfoodSwallowCount": 4,
+				"ChompFailDamage": 100,
+				"PlantfoodPushSPS": 3,
+				"PlantfoodPullSPS": 3,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 150,
+				"BeghouledCost": 1500,
+				"Toughness": 300,
+				"Family": "Melee",
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 4,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"glowfin_lantern"
+			],
+			"objdata": {
+				"FogLightRadius": 120,
+				"FogLightRadiusPlantfood": 180,
+				"Cooldown": 10,
+				"CooldownFrom": 1,
+				"SunCost": 25,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Sun",
+				"MintProductionFactor": 2,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 1,
+					"Plantfood": true
+				}
+			}
 		}
 	]
 }
