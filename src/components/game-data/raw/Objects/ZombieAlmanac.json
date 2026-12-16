@@ -12821,6 +12821,50 @@
 					"y": 1
 				}
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieAlmanacProperties",
+			"aliases": [
+				"quarter_pusher"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "TOUGHNESS",
+						"PROGRESS": 0.25,
+						"SORT": {
+							"en": "Average",
+							"zh": "一般"
+						}
+					},
+					{
+						"TYPE": "SPEED",
+						"PROGRESS": 0.5,
+						"SORT": {
+							"en": "Basic",
+							"zh": "普通"
+						}
+					}
+				],
+				"Introduction": {
+					"en": "Pushes a glitching arcade cabinet down the lane. It has never once lost a quarter, which is not the same as winning.",
+					"zh": "推着一台故障的街机机台穿过路线。它从没输过一枚硬币，但这不等于它赢过。"
+				},
+				"Special": [],
+				"Chat": {
+					"en": "Quarter Pusher Zombie insists the cabinet is just heavy. The cabinet insists it is a cabinet.",
+					"zh": "投币僵尸坚称机台只是很重。机台坚称自己就是个机台。"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				},
+				"DisplayScale": {
+					"x": 1,
+					"y": 1
+				}
+			}
 		}
 	]
 }

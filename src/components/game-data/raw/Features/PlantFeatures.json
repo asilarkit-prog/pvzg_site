@@ -6437,6 +6437,30 @@
 		},
 		{
 			"ID": 257,
+			"_CARDSPRITENAME": "arcade_spore_shroom",
+			"CODENAME": "arcade_spore_shroom",
+			"OBTAINWORLD": "eighties",
+			"BOOST": 2,
+			"ALMANAC": "RTID(arcade_spore_shroom@PlantAlmanac)",
+			"PROPS": "RTID(arcade_spore_shroom@PlantProps)",
+			"NAME": {
+				"en": "Arcade Spore-shroom",
+				"zh": "街机孢子菇"
+			},
+			"TAGS": [
+				"plant",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "PuffShroom",
+				"Plant": "PuffShroom"
+			}
+		},
+		{
+			"ID": 258,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6664,6 +6688,7 @@
 		"pea_err",
 		"pult_shroom",
 		"zap_choy",
+		"arcade_spore_shroom",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6924,6 +6949,7 @@
 		"pea_err",
 		"pult_shroom",
 		"zap_choy",
+		"arcade_spore_shroom",
 		"glowfin_lantern"
 	]
 }

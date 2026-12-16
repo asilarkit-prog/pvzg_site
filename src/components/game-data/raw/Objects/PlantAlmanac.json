@@ -13130,6 +13130,75 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantAlmanacProperties",
 			"aliases": [
+				"arcade_spore_shroom"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "SUNCOST"
+					},
+					{
+						"TYPE": "RECHARGE"
+					},
+					{
+						"TYPE": "TOUGHNESS"
+					},
+					{
+						"TYPE": "DAMAGE",
+						"VALUE": 20
+					},
+					{
+						"TYPE": "RANGE",
+						"SORT": {
+							"en": "3 Tiles",
+							"zh": "3 格"
+						}
+					},
+					{
+						"TYPE": "SPECIAL",
+						"SORT": {
+							"en": "Lifespan",
+							"zh": "生命周期"
+						}
+					},
+					{
+						"TYPE": "FAMILY"
+					}
+				],
+				"Introduction": {
+					"en": "Arcade Spore-shroom lives inside a glitching cabinet. Every few seconds the screen flickers and a spore comes out, sometimes in the wrong direction.",
+					"zh": "街机孢子菇住在一台故障的机台里。每隔几秒屏幕就会闪烁，然后冒出一颗孢子，有时还会飞错方向。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "Fires spores from inside a glitching cabinet. Spores sometimes fly in the wrong direction.",
+							"zh": "从故障的机台里发射孢子。孢子有时会飞错方向。"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Arcade Spore-shroom has beaten every level on the cabinet. The cabinet will not let it play again, which is why he keeps glitching.",
+					"zh": "街机孢子菇通关了机台上的每一关。机台不让他再玩，所以他才一直在故障。"
+				},
+				"BriefIntroduction": {
+					"en": "Glitches out of the cabinet",
+					"zh": "从机台里故障冒出来"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantAlmanacProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

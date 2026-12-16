@@ -86,6 +86,10 @@ def main():
              PLANT_DIR / f"plants_{plant['codename']}_c.webp")
 
     for zombie in data["zombies"]:
+        if zombie.get("art") == "placeholder":
+            size = Image.open(ZOMBIE_DIR / f"Zombie_{zombie_sprite[zombie['base']]}_0.webp").size
+            save(placeholder_card(size, zombie["name"]["en"]), ZOMBIE_DIR / f"Zombie_{zombie['sprite']}_0.webp")
+            continue
         source = ZOMBIE_DIR / f"Zombie_{zombie_sprite[zombie['base']]}_0.webp"
         if not source.exists():
             sys.exit(f"missing base art: {source}")

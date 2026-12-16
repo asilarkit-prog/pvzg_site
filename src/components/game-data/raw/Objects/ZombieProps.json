@@ -17050,6 +17050,25 @@
 				"HitRect": "RTID(GargantuarHitRect@RectangleProps)",
 				"AttackRect": "RTID(GargantuarAttackRect@RectangleProps)"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"quarter_pusher"
+			],
+			"objdata": {
+				"SunCost": 50,
+				"ChanceToReverse": 0,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"Toughness": 190,
+				"EatDPS": 100,
+				"WavePointCost": 100,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
 		}
 	]
 }
