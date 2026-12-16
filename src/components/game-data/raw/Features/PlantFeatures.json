@@ -6367,6 +6367,29 @@
 		},
 		{
 			"ID": 254,
+			"_CARDSPRITENAME": "pea_err",
+			"CODENAME": "pea_err",
+			"OBTAINWORLD": "future",
+			"BOOST": 2,
+			"ALMANAC": "RTID(pea_err@PlantAlmanac)",
+			"PROPS": "RTID(pea_err@PlantProps)",
+			"NAME": {
+				"en": "PEA.ERR",
+				"zh": "豌豆.ERR"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Peashooter",
+				"Plant": "Peashooter"
+			}
+		},
+		{
+			"ID": 255,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6591,6 +6614,7 @@
 		"anglerchomp",
 		"rhubarbarian",
 		"cob_cannon",
+		"pea_err",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6848,6 +6872,7 @@
 		"anglerchomp",
 		"rhubarbarian",
 		"cob_cannon",
+		"pea_err",
 		"glowfin_lantern"
 	]
 }

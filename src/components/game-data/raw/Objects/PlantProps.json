@@ -7063,6 +7063,32 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantProperties",
 			"aliases": [
+				"pea_err"
+			],
+			"objdata": {
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PlantfoodPeaCount": 60,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 100,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"PeaType": "pea",
+				"PeaTypePlantfood": "pea",
+				"Family": "Peashooter",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {
