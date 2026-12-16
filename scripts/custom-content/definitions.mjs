@@ -196,6 +196,28 @@ export const plants = [
     art: 'placeholder',
   },
   {
+    codename: 'zap_choy', base: 'bonkchoy', world: 'future',
+    name: { en: 'Zap Choy', zh: '电击菜问' },
+    brief: { en: 'Bonk Choy, but electric', zh: '带电的菜问' },
+    intro: {
+      en: 'Zap Choy is Bonk Choy charged with electricity. Every punch shocks the zombie it hits, and the shock can jump to another zombie nearby.',
+      zh: '电击菜问是充满电的菜问。每一拳都会电击被击中的僵尸，电流还可能跳到附近的另一只僵尸身上。',
+    },
+    chat: {
+      en: 'Zap Choy was struck by lightning mid-punch and has not stopped giggling since. He says it tickles.',
+      zh: '电击菜问出拳时被闪电击中，从那以后就一直在笑。他说这很痒。',
+    },
+    props: { SunCost: 175 },
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Can attack ahead or behind. Punches shock the target, and the shock can jump to a nearby zombie.',
+        zh: '能击打身前和身后的敌人。出拳会电击目标，电流可能跳到附近的僵尸身上。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },

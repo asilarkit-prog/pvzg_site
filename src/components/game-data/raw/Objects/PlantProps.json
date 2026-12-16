@@ -7117,6 +7117,35 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantProperties",
 			"aliases": [
+				"zap_choy"
+			],
+			"objdata": {
+				"Damage": 15,
+				"DamageHeavy": 30,
+				"DamagePlantfood": 60,
+				"PlantfoodHitCount": 25,
+				"ZombieDetectorWidth": 4,
+				"TombDetectorWidth": 3,
+				"AttackInterval": 0.3,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 175,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Melee",
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {
