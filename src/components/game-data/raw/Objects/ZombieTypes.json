@@ -4897,6 +4897,17 @@
 				"Properties": "RTID(deep_gargantuar@ZombieProps)",
 				"ZombieBasedOn": "pirate_gargantuar"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"quarter_pusher"
+			],
+			"objdata": {
+				"Properties": "RTID(quarter_pusher@ZombieProps)",
+				"ZombieBasedOn": "tutorial"
+			}
 		}
 	]
 }

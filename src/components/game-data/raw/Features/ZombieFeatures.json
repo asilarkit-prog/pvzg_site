@@ -5038,6 +5038,18 @@
         "en": "Leviathan Gargantuar",
         "zh": "深渊巨人僵尸"
       }
+    },
+    {
+      "_CARDSPRITENAME": "quarterpusher",
+      "CODENAME": "quarter_pusher",
+      "OBTAINWORLD": "eighties",
+      "ALMANAC": "RTID(quarter_pusher@ZombieAlmanac)",
+      "PROPS": "RTID(quarter_pusher@ZombieProps)",
+      "RES": "Basic",
+      "NAME": {
+        "en": "Quarter Pusher Zombie",
+        "zh": "投币僵尸"
+      }
     }
   ],
   "ALMANAC": [
@@ -5288,6 +5300,7 @@
     "deep_basic",
     "deep_armor1",
     "deep_armor4",
-    "deep_gargantuar"
+    "deep_gargantuar",
+    "quarter_pusher"
   ]
 }

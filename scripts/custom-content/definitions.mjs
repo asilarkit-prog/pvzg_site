@@ -223,6 +223,28 @@ export const plants = [
     art: 'placeholder',
   },
   {
+    codename: 'arcade_spore_shroom', base: 'puffshroom', world: 'eighties',
+    name: { en: 'Arcade Spore-shroom', zh: '街机孢子菇' },
+    brief: { en: 'Glitches out of the cabinet', zh: '从机台里故障冒出来' },
+    intro: {
+      en: 'Arcade Spore-shroom lives inside a glitching cabinet. Every few seconds the screen flickers and a spore comes out, sometimes in the wrong direction.',
+      zh: '街机孢子菇住在一台故障的机台里。每隔几秒屏幕就会闪烁，然后冒出一颗孢子，有时还会飞错方向。',
+    },
+    chat: {
+      en: 'Arcade Spore-shroom has beaten every level on the cabinet. The cabinet will not let it play again, which is why he keeps glitching.',
+      zh: '街机孢子菇通关了机台上的每一关。机台不让他再玩，所以他才一直在故障。',
+    },
+    props: {},
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Fires spores from inside a glitching cabinet. Spores sometimes fly in the wrong direction.',
+        zh: '从故障的机台里发射孢子。孢子有时会飞错方向。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },
@@ -319,5 +341,12 @@ export const zombies = [
     intro: { en: 'Leviathan Gargantuar is a colossal zombie draped in anchor chain. When damaged, it fires off a Pirate Imp.', zh: '深渊巨人僵尸是披着锚链的巨型僵尸。受伤时会弹出一只海盗小鬼。' },
     chat: { en: 'Leviathan Gargantuar is not the biggest thing in the trench. It is the biggest thing that can walk.', zh: '深渊巨人僵尸并不是海沟里最大的东西，却是最大的会走路的东西。' },
     props: {}, palette: 'abyssPearl', mix: 0.7,
+  },
+  {
+    codename: 'quarter_pusher', base: 'tutorial', world: 'eighties', sprite: 'quarterpusher',
+    name: { en: 'Quarter Pusher Zombie', zh: '投币僵尸' },
+    intro: { en: 'Pushes a glitching arcade cabinet down the lane. It has never once lost a quarter, which is not the same as winning.', zh: '推着一台故障的街机机台穿过路线。它从没输过一枚硬币，但这不等于它赢过。' },
+    chat: { en: 'Quarter Pusher Zombie insists the cabinet is just heavy. The cabinet insists it is a cabinet.', zh: '投币僵尸坚称机台只是很重。机台坚称自己就是个机台。' },
+    props: {}, art: 'placeholder',
   },
 ];
