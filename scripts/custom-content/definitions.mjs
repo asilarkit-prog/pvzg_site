@@ -344,9 +344,9 @@ export const zombies = [
   },
   {
     codename: 'quarter_pusher', base: 'tutorial', world: 'eighties', sprite: 'quarterpusher',
-    name: { en: 'Quarter Pusher Zombie', zh: '投币僵尸' },
+    name: { en: 'Arcade Zombie', zh: '街机僵尸' },
     intro: { en: 'Pushes a glitching arcade cabinet down the lane. It has never once lost a quarter, which is not the same as winning.', zh: '推着一台故障的街机机台穿过路线。它从没输过一枚硬币，但这不等于它赢过。' },
-    chat: { en: 'Quarter Pusher Zombie insists the cabinet is just heavy. The cabinet insists it is a cabinet.', zh: '投币僵尸坚称机台只是很重。机台坚称自己就是个机台。' },
+    chat: { en: 'Arcade Zombie insists the cabinet is just heavy. The cabinet insists it is a cabinet.', zh: '街机僵尸坚称机台只是很重。机台坚称自己就是个机台。' },
     props: {}, art: 'placeholder',
   },
 ];
