@@ -2579,6 +2579,17 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantType",
 			"aliases": [
+				"pult_shroom"
+			],
+			"objdata": {
+				"PlantBasedOn": "puffshroom",
+				"Properties": "RTID(pult_shroom@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

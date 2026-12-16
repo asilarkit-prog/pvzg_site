@@ -7089,6 +7089,34 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantProperties",
 			"aliases": [
+				"pult_shroom"
+			],
+			"objdata": {
+				"PeaType": "puffshroom_spore",
+				"PeaTypePlantfood": "puffshroom_spore",
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PlantfoodPeaCount": 30,
+				"LifeSpan": 60,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 75,
+				"BeghouledCost": 300,
+				"Toughness": 150,
+				"Family": "Poison",
+				"MintIgnoringLifeSpan": true,
+				"HitRect": "RTID(PuffShroomHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

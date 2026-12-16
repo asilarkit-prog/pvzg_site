@@ -277,7 +277,8 @@
 				"magnetshroom",
 				"scaredyshroom",
 				"hypnoshroom",
-				"peanut"
+				"peanut",
+				"pult_shroom"
 			],
 			"STARTINGLEVELS": [
 				"dark1"
