@@ -12219,13 +12219,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Gumdrop Shooters spit sticky gumdrops that cling to zombies. Sweet, messy, and surprisingly effective dental work.",
-					"zh": "软糖射手会吐出黏糊糊的软糖，牢牢粘在僵尸身上。又甜又脏，却出乎意料地有效。"
+					"en": "Gumdrop Shooter lobs sticky gumdrops that cling to zombies and slow them down. Sweet, sticky, and very hard to shake off.",
+					"zh": "软糖射手发射黏性软糖，粘住僵尸并让它们慢下来。又甜又黏，很难甩掉。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Gumdrop Shooter insists every shot is a gift. The zombies never say thank you, which he finds deeply rude.",
-					"zh": "软糖射手坚持认为每一发都是礼物。僵尸从不道谢，他觉得这太没礼貌了。"
+					"en": "Gumdrop Shooter believes every shot is a gift. The zombies have not thanked him yet.",
+					"zh": "软糖射手坚信每一发都是礼物。僵尸们至今还没道谢。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12277,13 +12277,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Lollipop Lobbers hurl spinning candy over the lane and onto the heads of the unprepared.",
-					"zh": "棒棒糖投手把旋转的糖果越过前排，砸在毫无防备的僵尸头上。"
+					"en": "Lollipop Lobber hurls spinning lollipops over the front rows and onto anyone standing too close to the lane.",
+					"zh": "棒棒糖投手把旋转的棒棒糖越过前排，砸向站得太近的僵尸。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Lollipop Lobber was told sharing is caring. He now shares at a distance, at speed.",
-					"zh": "棒棒糖投手被教导“分享就是关爱”。于是他现在远距离、高速度地分享。"
+					"en": "Lollipop Lobber was taught that sharing is caring. He now shares from a distance, at high speed.",
+					"zh": "棒棒糖投手被教导分享就是关爱，于是他现在远距离、高速度地分享。"
 				},
 				"BriefIntroduction": {
 					"en": "Lobs spinning lollipops",
@@ -12324,13 +12324,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Jellybean Walls are dense, chewy, and tough to bite through. Zombies tire of the effort long before the wall does.",
-					"zh": "软糖坚果墙又密又韧，很难咬穿。僵尸往往在它倒下之前就先累了。"
+					"en": "Jellybean Wall is dense, chewy, and surprisingly tough. Zombies gnaw on it for ages and get nowhere.",
+					"zh": "软糖豆墙又密又韧，还出奇地结实。僵尸啃了半天也没啃动。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Jellybean Wall has been called many things, most of them flavors. He refuses to answer to “licorice”.",
-					"zh": "软糖坚果墙被人叫过很多名字，大多是口味。唯独“甘草味”他拒不答应。"
+					"en": "Jellybean Wall has been called many flavors. He answers to none of them, except wall.",
+					"zh": "软糖豆墙被叫过许多口味的名字，除了“墙”，他一个都不应。"
 				},
 				"BriefIntroduction": {
 					"en": "Bouncy, chewy defense",
@@ -12371,13 +12371,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Sugarbloom turns sunlight into energy faster than any garden has a right to expect, mostly out of sugar rush.",
-					"zh": "糖霜向日葵把阳光转化成能量的速度快得离谱，全靠糖分上头。"
+					"en": "Sugarbloom turns sunlight into sun faster than any garden should. The sugar rush does most of the work.",
+					"zh": "糖霜向日葵把阳光转化成阳光的速度快得不合常理，糖分上头居功至伟。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Sugarbloom has not stopped vibrating since the Candy Kingdom opened. Nobody is brave enough to tell her.",
-					"zh": "自从糖果王国开放，糖霜向日葵就一直在发抖。没人敢告诉她。"
+					"en": "Sugarbloom has been vibrating since the Candy Kingdom opened. Nobody has the courage to ask her to sit down.",
+					"zh": "自从糖果王国开放，糖霜向日葵就一直在发抖。没人敢请她坐下。"
 				},
 				"BriefIntroduction": {
 					"en": "Produces sun, dusted in sugar",
@@ -12422,8 +12422,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Magma Peas fire molten peas that burn on contact. Use oven mitts when handling the seed packet.",
-					"zh": "熔岩豌豆发射一碰就燃的熔融豌豆。拿种子包时请戴上隔热手套。"
+					"en": "Magma Pea fires molten peas that burn on contact. Handle the seed packet with oven mitts.",
+					"zh": "熔岩豌豆发射一碰就燃的熔融豌豆。拿种子包时请戴隔热手套。"
 				},
 				"Special": [
 					{
@@ -12448,8 +12448,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Magma Pea grew up inside a volcano and still calls every other plant “cold”.",
-					"zh": "熔岩豌豆在火山里长大，至今仍把别的植物都叫作“凉的”。"
+					"en": "Magma Pea grew up in a volcano and still calls every other plant cold.",
+					"zh": "熔岩豌豆在火山里长大，至今仍把其他植物都叫作“凉的”。"
 				},
 				"BriefIntroduction": {
 					"en": "Shoots molten peas",
@@ -12490,8 +12490,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Obsidian Nuts are cooled lava glass shaped like walls. Hard, tall, and not recommended for licking.",
-					"zh": "黑曜石坚果是冷却后的火山玻璃，被塑成了墙的模样。又硬又高，请勿舔舐。"
+					"en": "Obsidian Nut is a wall of cooled volcanic glass with razor edges. Hard, tall, and not recommended for licking.",
+					"zh": "黑曜石坚果是冷却的火山玻璃做成的墙，棱角锋利。又硬又高，请勿舔舐。"
 				},
 				"Special": [
 					{
@@ -12506,8 +12506,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Obsidian Nut is very proud of his edges. He will tell you about them while a zombie chews on him.",
-					"zh": "黑曜石坚果很为自己的棱角自豪，哪怕僵尸正啃着他，他也要接着讲。"
+					"en": "Obsidian Nut is very proud of his edges. He will describe them while a zombie is chewing on him.",
+					"zh": "黑曜石坚果非常自豪于他的棱角，哪怕僵尸正在啃他，他也会一边描述一边忍着。"
 				},
 				"BriefIntroduction": {
 					"en": "Razor-edged tall wall",
@@ -12548,13 +12548,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Cinder Marigolds bloom in ash and drop coins still warm from the forge. Wait a moment before picking them up.",
-					"zh": "余烬金盏花在灰烬中盛开，掉下的金币还带着炉火的余温。捡之前稍等一下。"
+					"en": "Cinder Marigold blooms in ash and drops coins still warm from the forge. Give them a moment before you grab them.",
+					"zh": "余烬金盏花在灰烬中开放，掉下的金币还带着炉火的余温。捡之前请稍等片刻。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Cinder Marigold insists she is not “smoldering”. She is “radiating”. There is a difference, apparently.",
-					"zh": "余烬金盏花坚称自己不是“闷烧”，而是“散发”。据说这两者有区别。"
+					"en": "Cinder Marigold insists she is not smoldering. She is radiating. There is a difference, apparently.",
+					"zh": "余烬金盏花坚称自己不是在闷烧，而是在散发热量。据说这两者有区别。"
 				},
 				"BriefIntroduction": {
 					"en": "Drops glowing coins",
@@ -12606,8 +12606,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Lava Melons launch glowing melons that splash everything nearby with heat.",
-					"zh": "熔岩西瓜投手发射灼热的西瓜，周围的一切都会被热浪溅到。"
+					"en": "Lava Melon lobs glowing melons that splash heat across everything nearby. Keep your distance.",
+					"zh": "熔岩西瓜投手抛出发光的西瓜，热浪会溅满附近的一切。请保持距离。"
 				},
 				"Special": [
 					{
@@ -12622,8 +12622,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Lava Melon is the reason the picnic area has a safety perimeter now.",
-					"zh": "熔岩西瓜投手就是野餐区现在要设安全线的原因。"
+					"en": "Lava Melon is the reason the picnic area now has a safety line painted on the grass.",
+					"zh": "熔岩西瓜投手是野餐区草地上现在要画安全线的原因。"
 				},
 				"BriefIntroduction": {
 					"en": "Lobs flaming melons",
@@ -12668,8 +12668,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Pearl Peas launch cold, glossy pearls that slow zombies right down. The shine is entirely intentional.",
-					"zh": "珍珠豌豆发射冰凉圆润的珍珠，让僵尸慢下来。这份光泽完全是故意的。"
+					"en": "Pearl Pea fires cold, glossy pearls that slow zombies right down. The shine is entirely intentional.",
+					"zh": "珍珠豌豆发射冰凉光滑的珍珠，让僵尸慢下来。这份光泽完全是故意的。"
 				},
 				"Special": [
 					{
@@ -12684,8 +12684,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Pearl Pea began as a small irritation. Look at him now. The zombies are still irritated.",
-					"zh": "珍珠豌豆起初只是一点小烦恼。看看他现在。僵尸们依旧很烦恼。"
+					"en": "Pearl Pea started as a small irritation. Look at him now. The zombies are still irritated.",
+					"zh": "珍珠豌豆起初只是一点小烦恼，看看他现在。僵尸们依旧很烦恼。"
 				},
 				"BriefIntroduction": {
 					"en": "Fires slowing pearls",
@@ -12726,12 +12726,12 @@
 					}
 				],
 				"Introduction": {
-					"en": "Coral Walls grow slowly and stand firm. Zombies that stop to admire them rarely finish the thought.",
-					"zh": "珊瑚墙生长缓慢，却稳如磐石。停下来欣赏它们的僵尸，往往想不完这个念头。"
+					"en": "Coral Wall grows slowly and stands firm. Zombies that stop to admire it rarely finish the thought.",
+					"zh": "珊瑚墙生长缓慢，却稳如磐石。停下来欣赏它的僵尸，往往想不完这个念头。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Coral Wall has hosted three crabs, a clownfish, and one confused zombie. All rent-free.",
+					"en": "Coral Wall has hosted three crabs, a clownfish, and one confused zombie, all rent-free.",
 					"zh": "珊瑚墙收留过三只螃蟹、一条小丑鱼和一只迷路的僵尸，全都不收房租。"
 				},
 				"BriefIntroduction": {
@@ -12773,8 +12773,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Anglerchomps dangle a glowing lure to draw zombies close, then swallow them whole. Digestion takes a while.",
-					"zh": "鮟鱇大嘴花垂下发光的诱饵把僵尸引过来，然后一口吞下。消化需要一点时间。"
+					"en": "Anglerchomp dangles a glowing lure to draw zombies close, then swallows them whole. Digestion takes a while.",
+					"zh": "鮟鱇大嘴花垂下发光的诱饵把僵尸引近，然后整个吞下。消化需要一段时间。"
 				},
 				"Special": [
 					{
@@ -12789,8 +12789,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Anglerchomp insists the lure is a “friendly lantern”. The zombies agree, right up until they do not.",
-					"zh": "鮟鱇大嘴花坚称那只诱饵是“友好的小灯笼”。僵尸们也这么认为，直到不这么认为为止。"
+					"en": "Anglerchomp insists the lure is a friendly lantern. The zombies agreed, right up until they did not.",
+					"zh": "鮟鱇大嘴花坚称那诱饵是友好的小灯笼。僵尸们也这么认为，直到不再这么认为为止。"
 				},
 				"BriefIntroduction": {
 					"en": "Lures and swallows zombies",
@@ -12835,7 +12835,7 @@
 					}
 				],
 				"Introduction": {
-					"en": "Rhubarbarian is a rolled-up fighter from the Frostbite Caves. It punches zombies much harder than Bonk Choy does, and it does not need a reason to start.",
+					"en": "Rhubarbarian is a rolled-up fighter from the Frostbite Caves. It punches much harder than Bonk Choy and never needs a reason to start.",
 					"zh": "大黄战士是来自冰封洞穴的卷起来的战士。它出拳比菜问重得多，而且从不需要理由开打。"
 				},
 				"Special": [
@@ -12852,7 +12852,7 @@
 				],
 				"Chat": {
 					"en": "Rhubarbarian once punched a glacier and apologized to it. Then he punched it again, to be sure.",
-					"zh": "大黄战士曾经一拳打在冰川上，还向它道了歉。然后他又补了一拳，以防万一。"
+					"zh": "大黄战士曾一拳打在冰川上，还向它道了歉。然后又补了一拳，以防万一。"
 				},
 				"BriefIntroduction": {
 					"en": "Punches harder than Bonk Choy",
@@ -12921,7 +12921,7 @@
 				],
 				"Chat": {
 					"en": "Cob Cannon only gets one shot, so it makes it count. It was told this is inspirational.",
-					"zh": "玉米加农炮只有一次机会，所以它格外珍惜。它被告知这很励志。"
+					"zh": "玉米加农炮只有一次机会，所以格外珍惜。它被告知这很励志。"
 				},
 				"BriefIntroduction": {
 					"en": "One-shot cob missile",
@@ -12966,8 +12966,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "PEA.ERR is a peashooter with a corrupted sprite. Its animations stutter, and it flickers between peashooter variants while firing random projectiles. Nobody knows what comes out next.",
-					"zh": "PEA.ERR是一株画面损坏的豌豆射手。动画会卡顿，射击时还会在多种豌豆射手变体之间闪烁，发射随机的弹药。没人知道下一发会是什么。"
+					"en": "PEA.ERR is a peashooter with a corrupted sprite. Its animations stutter, and it flickers between variants while firing random projectiles.",
+					"zh": "PEA.ERR是一株画面损坏的豌豆射手。动画会卡顿，射击时还会在多种变体之间闪烁，发射随机弹药。"
 				},
 				"Special": [
 					{
@@ -12982,8 +12982,8 @@
 					}
 				],
 				"Chat": {
-					"en": "PEA.ERR says it is not broken, just \"experiencing variety\". Its last bug report is still open.",
-					"zh": "PEA.ERR说它没有坏，只是“正在体验多样性”。它最后一份错误报告至今还没关闭。"
+					"en": "PEA.ERR says it is not broken, just experiencing variety. Its last bug report is still open.",
+					"zh": "PEA.ERR说它没有坏，只是在体验多样性。它最后一份错误报告至今还没关闭。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -13024,8 +13024,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Glowfin Lanterns bathe the surrounding lawn in soft bioluminescent light, which is wonderful for visibility and terrible for sneaking.",
-					"zh": "荧鳍灯笼用柔和的生物荧光照亮周围的草坪，视野大好，偷偷摸摸却不行了。"
+					"en": "Glowfin Lantern bathes the lawn in soft bioluminescent light. Great for visibility, terrible for sneaking.",
+					"zh": "荧鳍灯笼用柔和的生物荧光照亮草坪。视野大好，偷偷摸摸却不行。"
 				},
 				"Special": [
 					{
@@ -13060,8 +13060,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Glowfin Lantern has never once been lost in the dark. Everyone else has, constantly, and she finds it hilarious.",
-					"zh": "荧鳍灯笼从没在黑暗中迷过路。别人老迷路，她觉得特别好笑。"
+					"en": "Glowfin Lantern has never once gotten lost in the dark. Everyone else has, constantly, and she finds it hilarious.",
+					"zh": "荧鳍灯笼从没在黑暗中迷过路。别人却总是迷路，她觉得这特别好笑。"
 				},
 				"BriefIntroduction": {
 					"en": "Lights up the dark",

@@ -12236,13 +12236,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "A zombie running on pure sugar. It is not faster, just more confident about it.",
-					"zh": "靠纯糖分运转的僵尸。并没有更快，只是更有自信。"
+					"en": "Sugar Rush Zombie runs on pure candy. It is not faster, just more confident about it.",
+					"zh": "糖分过载僵尸靠纯糖分运转。它并没有更快，只是更有自信。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Sugar Rush Zombie has had nine lollipops and a revelation. The revelation is brains.",
-					"zh": "糖分过载僵尸吃了九根棒棒糖，还有了个顿悟。顿悟的内容是脑子。"
+					"en": "Sugar Rush Zombie had nine lollipops and a revelation. The revelation was brains.",
+					"zh": "糖分过载僵尸吃了九根棒棒糖，还有了一个顿悟，顿悟的内容是脑子。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12280,12 +12280,12 @@
 					}
 				],
 				"Introduction": {
-					"en": "Wears an oversized gumdrop as a helmet. It absorbs hits with a satisfying squish.",
-					"zh": "头戴一颗超大软糖当头盔，挨打时会发出一声令人满足的“噗叽”。"
+					"en": "Gumdrop-head Zombie wears an oversized gumdrop as a helmet. It absorbs hits with a satisfying squish.",
+					"zh": "软糖头僵尸戴着一颗超大软糖当头盔，挨打时会发出令人满足的“噗叽”声。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Gumdrop-head Zombie knows it is only a helmet. It is also, technically, lunch.",
+					"en": "Gumdrop-head Zombie knows the gumdrop is only a helmet. It is also, technically, lunch.",
 					"zh": "软糖头僵尸知道那只是头盔。严格来说，它也算午餐。"
 				},
 				"DisplayOffset": {
@@ -12324,13 +12324,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Carries a hardened toffee pail on its head. Very durable, and very hard on the teeth.",
-					"zh": "头顶一只凝固的太妃糖桶。非常耐打，也非常伤牙。"
+					"en": "Toffee-bucket Zombie carries a hardened toffee pail on its head. Very durable, and very hard on the teeth.",
+					"zh": "太妃糖桶僵尸头顶一只凝固的太妃糖桶。非常耐打，也非常伤牙。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Toffee-bucket Zombie loves the sound a good hit makes. “Crunch,” he calls it. “Bad news,” says the pail.",
-					"zh": "太妃糖桶僵尸喜欢被敲出的声响，他管那叫“嘎嘣”。那只桶则管它叫“坏消息”。"
+					"en": "Toffee-bucket Zombie loves the sound a good hit makes. He calls it crunch. The pail calls it bad news.",
+					"zh": "太妃糖桶僵尸喜欢被敲中时的声音，他管那叫嘎嘣。那只桶管它叫坏消息。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12368,8 +12368,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "A giant gummy brute that smashes plants flat, then bounces back a little. Tough to put down.",
-					"zh": "一只巨大的软糖壮汉，把植物砸扁后还会弹回一点。很难放倒。"
+					"en": "Gummy Gargantuar is a giant gummy brute that smashes plants flat and bounces back a little. Hard to put down.",
+					"zh": "软糖巨人僵尸是一只巨大的软糖壮汉，把植物砸扁后还会弹回一点，很难放倒。"
 				},
 				"Special": [
 					{
@@ -12394,8 +12394,8 @@
 					}
 				],
 				"Chat": {
-					"en": "Gummy Gargantuar was assembled from four zombies and a candy mold. Nobody asked it how it feels.",
-					"zh": "软糖巨人僵尸由四只僵尸和一个糖果模具拼成。没人问过它感觉如何。"
+					"en": "Gummy Gargantuar was assembled from four zombies and a candy mold. Nobody asked how it feels about that.",
+					"zh": "软糖巨人僵尸由四只僵尸和一个糖果模具拼成。没人问过它对此有何感受。"
 				},
 				"DisplayOffset": {
 					"x": 20,
@@ -12433,13 +12433,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Smolders as it shuffles. It is mostly ash, and mostly unbothered.",
-					"zh": "一边走一边冒烟。主要成分是灰烬，而且基本不当回事。"
+					"en": "Cinder Zombie smolders as it shuffles. It is mostly ash, and mostly unbothered.",
+					"zh": "余烬僵尸一边蹒跚，一边冒烟。主要成分是灰烬，而且基本不当回事。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Cinder Zombie leaves footprints that glow for a few seconds. He considers this branding.",
-					"zh": "余烬僵尸的脚印会亮上几秒。他认为这是品牌建设。"
+					"en": "Cinder Zombie leaves footprints that glow for a few seconds. He calls this branding.",
+					"zh": "余烬僵尸的脚印会亮上几秒。他管这叫品牌建设。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12477,13 +12477,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "A cone of cooled slag shields its head. It cracks, glows, and holds on a little longer than expected.",
-					"zh": "头上扣着一只冷却的熔渣锥帽，会开裂、发光，比预想的多撑一会儿。"
+					"en": "Slag-cone Zombie wears a cooled slag cone on its head. It cracks, glows, and holds on longer than expected.",
+					"zh": "熔渣锥帽僵尸头上扣着一顶冷却的熔渣锥帽。它会开裂、发光，还比预想的撑得更久。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Slag-cone Zombie was told the hat was “just a rock”. He has been wearing it ever since, out of spite.",
-					"zh": "熔渣锥帽僵尸被告知这顶帽子“不过是块石头”。他从此赌气一直戴着。"
+					"en": "Slag-cone Zombie was told the cone is just a rock. He has worn it ever since, out of spite.",
+					"zh": "熔渣锥帽僵尸被告知那顶帽子只是块石头。他从此赌气一直戴着。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12521,8 +12521,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "Carries a flaming torch that sets plants alight along the lane. Very proud of the torch.",
-					"zh": "举着火把，把一路上的植物点燃。对这支火把非常自豪。"
+					"en": "Lava Walker Zombie carries a flaming torch that sets plants alight along the lane. Very proud of the torch.",
+					"zh": "踏岩行者僵尸举着火把，一路点燃沿途的植物。非常以这支火把为豪。"
 				},
 				"Special": [
 					{
@@ -12547,7 +12547,7 @@
 					}
 				],
 				"Chat": {
-					"en": "Lava Walker Zombie walked across a lava field once. He tells everyone. Nobody has the heart to mention the boots.",
+					"en": "Lava Walker Zombie crossed a lava field once and tells everyone. Nobody has the heart to mention the boots.",
 					"zh": "踏岩行者僵尸曾走过一片熔岩地，逢人便讲。没人忍心提那双靴子的事。"
 				},
 				"DisplayOffset": {
@@ -12586,8 +12586,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "A hulking zombie fused with volcanic rock. It launches an Imp Mummy when damaged.",
-					"zh": "与火山岩融为一体的庞然巨人，受伤时会弹出一只小鬼木乃伊。"
+					"en": "Basalt Gargantuar is a hulking zombie fused with volcanic rock. When damaged, it launches an Imp Mummy.",
+					"zh": "玄武岩巨人僵尸是与火山岩融为一体的庞然巨人。受伤时会弹出一只小鬼木乃伊。"
 				},
 				"Special": [
 					{
@@ -12613,7 +12613,7 @@
 				],
 				"Chat": {
 					"en": "Basalt Gargantuar has never been cold. It is one of the few things he is humble about.",
-					"zh": "玄武岩巨人僵尸从没觉得冷过。这是他为数不多愿意谦虚的事。"
+					"zh": "玄武岩巨人僵尸从没觉得冷过，这是他为数不多愿意谦虚的事。"
 				},
 				"DisplayOffset": {
 					"x": 20,
@@ -12651,13 +12651,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "Dragged itself up from the ocean floor. Mostly seaweed, entirely determined.",
-					"zh": "从海底一路爬上来的僵尸。大半是海藻，意志却无比坚定。"
+					"en": "Trench Zombie dragged itself up from the ocean floor. Mostly seaweed, entirely determined.",
+					"zh": "海沟僵尸从海底一路爬了上来。大半是海藻，意志却无比坚定。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Trench Zombie remembers the pressure down there fondly. Up here it is all light and noise and plants.",
-					"zh": "海沟僵尸怀念海底的压强。这上面又是光又是噪音，还有植物。"
+					"en": "Trench Zombie misses the pressure down there. Up here it is all light, noise and plants.",
+					"zh": "海沟僵尸怀念海底的压强。这里却是光、噪音和植物。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12695,13 +12695,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "A barnacle-crusted cone protects its head. It scrapes, it clings, and it is extremely salty.",
-					"zh": "头上扣着一只布满藤壶的锥帽，刮擦、附着，而且咸得要命。"
+					"en": "Barnacle-cone Zombie wears a barnacle-crusted cone. It scrapes, it clings, and it is extremely salty.",
+					"zh": "藤壶锥帽僵尸戴着一顶布满藤壶的锥帽。会刮擦、会附着，而且咸得要命。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Barnacle-cone Zombie is not sure which part is the hat and which is the barnacles. Neither are the barnacles.",
-					"zh": "藤壶锥帽僵尸分不清哪部分是帽子、哪部分是藤壶。藤壶们也分不清。"
+					"en": "Barnacle-cone Zombie cannot tell where the hat ends and the barnacles begin. Neither can the barnacles.",
+					"zh": "藤壶锥帽僵尸分不清帽子从哪里结束、藤壶从哪里开始。藤壶们也分不清。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12739,13 +12739,13 @@
 					}
 				],
 				"Introduction": {
-					"en": "A brass diving helmet makes it very hard to hurt. It sees little and hears less.",
-					"zh": "一顶黄铜潜水头盔让它极难受伤。它看不清也听不清。"
+					"en": "Diving-helmet Zombie wears a brass diving helmet that makes it very hard to hurt. It sees little and hears less.",
+					"zh": "潜水头盔僵尸戴着黄铜潜水头盔，极难受伤。它看不清，也听不清。"
 				},
 				"Special": [],
 				"Chat": {
-					"en": "Diving-helmet Zombie has been breathing his own breath since 1923. He recommends it.",
-					"zh": "潜水头盔僵尸从 1923 年起就一直在呼吸自己的气息。他对此大力推荐。"
+					"en": "Diving-helmet Zombie has been breathing his own breath since 1923. He highly recommends it.",
+					"zh": "潜水头盔僵尸从1923年起就一直在呼吸自己的气息。他对此大力推荐。"
 				},
 				"DisplayOffset": {
 					"x": 0,
@@ -12783,8 +12783,8 @@
 					}
 				],
 				"Introduction": {
-					"en": "A colossal zombie draped in anchor chain. It fires off a Pirate Imp when damaged.",
-					"zh": "披着锚链的巨型僵尸，受伤时会弹出一只海盗小鬼。"
+					"en": "Leviathan Gargantuar is a colossal zombie draped in anchor chain. When damaged, it fires off a Pirate Imp.",
+					"zh": "深渊巨人僵尸是披着锚链的巨型僵尸。受伤时会弹出一只海盗小鬼。"
 				},
 				"Special": [
 					{
@@ -12809,7 +12809,7 @@
 					}
 				],
 				"Chat": {
-					"en": "Leviathan Gargantuar is not the largest thing in the trench. He is the largest thing that can walk.",
+					"en": "Leviathan Gargantuar is not the biggest thing in the trench. It is the biggest thing that can walk.",
 					"zh": "深渊巨人僵尸并不是海沟里最大的东西，却是最大的会走路的东西。"
 				},
 				"DisplayOffset": {
