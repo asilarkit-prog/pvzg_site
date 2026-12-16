@@ -2590,6 +2590,17 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantType",
 			"aliases": [
+				"zap_choy"
+			],
+			"objdata": {
+				"PlantBasedOn": "bonkchoy",
+				"Properties": "RTID(zap_choy@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

@@ -13068,6 +13068,68 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantAlmanacProperties",
 			"aliases": [
+				"zap_choy"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "SUNCOST"
+					},
+					{
+						"TYPE": "RECHARGE"
+					},
+					{
+						"TYPE": "TOUGHNESS"
+					},
+					{
+						"TYPE": "DAMAGE",
+						"VALUE": 15
+					},
+					{
+						"TYPE": "RANGE",
+						"SORT": {
+							"en": "Close",
+							"zh": "接近"
+						}
+					},
+					{
+						"TYPE": "FAMILY"
+					}
+				],
+				"Introduction": {
+					"en": "Zap Choy is Bonk Choy charged with electricity. Every punch shocks the zombie it hits, and the shock can jump to another zombie nearby.",
+					"zh": "电击菜问是充满电的菜问。每一拳都会电击被击中的僵尸，电流还可能跳到附近的另一只僵尸身上。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "Can attack ahead or behind. Punches shock the target, and the shock can jump to a nearby zombie.",
+							"zh": "能击打身前和身后的敌人。出拳会电击目标，电流可能跳到附近的僵尸身上。"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Zap Choy was struck by lightning mid-punch and has not stopped giggling since. He says it tickles.",
+					"zh": "电击菜问出拳时被闪电击中，从那以后就一直在笑。他说这很痒。"
+				},
+				"BriefIntroduction": {
+					"en": "Bonk Choy, but electric",
+					"zh": "带电的菜问"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantAlmanacProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

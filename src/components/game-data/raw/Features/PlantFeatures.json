@@ -6414,6 +6414,29 @@
 		},
 		{
 			"ID": 256,
+			"_CARDSPRITENAME": "zap_choy",
+			"CODENAME": "zap_choy",
+			"OBTAINWORLD": "future",
+			"BOOST": 3,
+			"ALMANAC": "RTID(zap_choy@PlantAlmanac)",
+			"PROPS": "RTID(zap_choy@PlantProps)",
+			"NAME": {
+				"en": "Zap Choy",
+				"zh": "电击菜问"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "BonkChoy",
+				"Plant": "BonkChoy"
+			}
+		},
+		{
+			"ID": 257,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6640,6 +6663,7 @@
 		"cob_cannon",
 		"pea_err",
 		"pult_shroom",
+		"zap_choy",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6899,6 +6923,7 @@
 		"cob_cannon",
 		"pea_err",
 		"pult_shroom",
+		"zap_choy",
 		"glowfin_lantern"
 	]
 }
