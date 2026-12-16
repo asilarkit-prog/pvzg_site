@@ -1215,6 +1215,48 @@
 				"megagatling10",
 				"megagatling11"
 			]
+		},
+		{
+			"DIFFICULTY": 3,
+			"CODENAME": "candyland",
+			"RESNAME": "Candyland",
+			"EPIC_TARGET": "epic",
+			"PLANTS": [
+				"gumdrop_shooter",
+				"lollipop_lobber",
+				"jellybean_wall",
+				"sugarbloom"
+			],
+			"STARTINGLEVELS": [],
+			"LEVELS": []
+		},
+		{
+			"DIFFICULTY": 3,
+			"CODENAME": "volcano",
+			"RESNAME": "Volcano",
+			"EPIC_TARGET": "epic",
+			"PLANTS": [
+				"magma_pea",
+				"obsidian_nut",
+				"cinder_marigold",
+				"lava_melon"
+			],
+			"STARTINGLEVELS": [],
+			"LEVELS": []
+		},
+		{
+			"DIFFICULTY": 3,
+			"CODENAME": "deepsea",
+			"RESNAME": "DeepSea",
+			"EPIC_TARGET": "epic",
+			"PLANTS": [
+				"pearl_pea",
+				"coral_wall",
+				"anglerchomp",
+				"glowfin_lantern"
+			],
+			"STARTINGLEVELS": [],
+			"LEVELS": []
 		}
 	]
 }

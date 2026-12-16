@@ -4894,6 +4894,150 @@
         "en": "Treasure Yeti",
         "zh": "宝藏雪人"
       }
+    },
+    {
+      "_CARDSPRITENAME": "candybasic",
+      "CODENAME": "candy_basic",
+      "OBTAINWORLD": "candyland",
+      "ALMANAC": "RTID(candy_basic@ZombieAlmanac)",
+      "PROPS": "RTID(candy_basic@ZombieProps)",
+      "RES": "Basic",
+      "NAME": {
+        "en": "Sugar Rush Zombie",
+        "zh": "糖分过载僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "candyarmor1",
+      "CODENAME": "candy_armor1",
+      "OBTAINWORLD": "candyland",
+      "ALMANAC": "RTID(candy_armor1@ZombieAlmanac)",
+      "PROPS": "RTID(candy_armor1@ZombieProps)",
+      "RES": "Basic",
+      "NAME": {
+        "en": "Gumdrop-head Zombie",
+        "zh": "软糖头僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "candyarmor2",
+      "CODENAME": "candy_armor2",
+      "OBTAINWORLD": "candyland",
+      "ALMANAC": "RTID(candy_armor2@ZombieAlmanac)",
+      "PROPS": "RTID(candy_armor2@ZombieProps)",
+      "RES": "Basic",
+      "NAME": {
+        "en": "Toffee-bucket Zombie",
+        "zh": "太妃糖桶僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "candygargantuar",
+      "CODENAME": "candy_gargantuar",
+      "OBTAINWORLD": "candyland",
+      "ALMANAC": "RTID(candy_gargantuar@ZombieAlmanac)",
+      "PROPS": "RTID(candy_gargantuar@ZombieProps)",
+      "RES": "Gargantuar",
+      "NAME": {
+        "en": "Gummy Gargantuar",
+        "zh": "软糖巨人僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "magmabasic",
+      "CODENAME": "magma_basic",
+      "OBTAINWORLD": "volcano",
+      "ALMANAC": "RTID(magma_basic@ZombieAlmanac)",
+      "PROPS": "RTID(magma_basic@ZombieProps)",
+      "RES": "EgyptBasic",
+      "NAME": {
+        "en": "Cinder Zombie",
+        "zh": "余烬僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "magmaarmor1",
+      "CODENAME": "magma_armor1",
+      "OBTAINWORLD": "volcano",
+      "ALMANAC": "RTID(magma_armor1@ZombieAlmanac)",
+      "PROPS": "RTID(magma_armor1@ZombieProps)",
+      "RES": "EgyptBasic",
+      "NAME": {
+        "en": "Slag-cone Zombie",
+        "zh": "熔渣锥帽僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "magmaexplorer",
+      "CODENAME": "magma_explorer",
+      "OBTAINWORLD": "volcano",
+      "ALMANAC": "RTID(magma_explorer@ZombieAlmanac)",
+      "PROPS": "RTID(magma_explorer@ZombieProps)",
+      "RES": "EgyptExplorer",
+      "NAME": {
+        "en": "Lava Walker Zombie",
+        "zh": "踏岩行者僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "magmagargantuar",
+      "CODENAME": "magma_gargantuar",
+      "OBTAINWORLD": "volcano",
+      "ALMANAC": "RTID(magma_gargantuar@ZombieAlmanac)",
+      "PROPS": "RTID(magma_gargantuar@ZombieProps)",
+      "RES": "EgyptGargantuar",
+      "NAME": {
+        "en": "Basalt Gargantuar",
+        "zh": "玄武岩巨人僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "deepbasic",
+      "CODENAME": "deep_basic",
+      "OBTAINWORLD": "deepsea",
+      "ALMANAC": "RTID(deep_basic@ZombieAlmanac)",
+      "PROPS": "RTID(deep_basic@ZombieProps)",
+      "RES": "PirateBasic",
+      "NAME": {
+        "en": "Trench Zombie",
+        "zh": "海沟僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "deeparmor1",
+      "CODENAME": "deep_armor1",
+      "OBTAINWORLD": "deepsea",
+      "ALMANAC": "RTID(deep_armor1@ZombieAlmanac)",
+      "PROPS": "RTID(deep_armor1@ZombieProps)",
+      "RES": "PirateBasic",
+      "NAME": {
+        "en": "Barnacle-cone Zombie",
+        "zh": "藤壶锥帽僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "deeparmor4",
+      "CODENAME": "deep_armor4",
+      "OBTAINWORLD": "deepsea",
+      "ALMANAC": "RTID(deep_armor4@ZombieAlmanac)",
+      "PROPS": "RTID(deep_armor4@ZombieProps)",
+      "RES": "PirateBasic",
+      "NAME": {
+        "en": "Diving-helmet Zombie",
+        "zh": "潜水头盔僵尸"
+      }
+    },
+    {
+      "_CARDSPRITENAME": "deepgargantuar",
+      "CODENAME": "deep_gargantuar",
+      "OBTAINWORLD": "deepsea",
+      "ALMANAC": "RTID(deep_gargantuar@ZombieAlmanac)",
+      "PROPS": "RTID(deep_gargantuar@ZombieProps)",
+      "RES": "PirateGargantuar",
+      "NAME": {
+        "en": "Leviathan Gargantuar",
+        "zh": "深渊巨人僵尸"
+      }
     }
   ],
   "ALMANAC": [
@@ -5132,6 +5276,18 @@
     "bobsled",
     "catapult",
     "supernova_gargantuar",
-    "treasureyeti"
+    "treasureyeti",
+    "candy_basic",
+    "candy_armor1",
+    "candy_armor2",
+    "candy_gargantuar",
+    "magma_basic",
+    "magma_armor1",
+    "magma_explorer",
+    "magma_gargantuar",
+    "deep_basic",
+    "deep_armor1",
+    "deep_armor4",
+    "deep_gargantuar"
   ]
 }

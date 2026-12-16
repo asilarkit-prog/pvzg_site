@@ -16771,6 +16771,285 @@
 					"easter_armor4"
 				]
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"candy_basic"
+			],
+			"objdata": {
+				"SunCost": 50,
+				"ChanceToReverse": 0,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"Toughness": 190,
+				"EatDPS": 100,
+				"WavePointCost": 100,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"candy_armor1"
+			],
+			"objdata": {
+				"SunCost": 75,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"Toughness": 190,
+				"EatDPS": 100,
+				"WavePointCost": 200,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors": [
+					"modern_armor1"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"candy_armor2"
+			],
+			"objdata": {
+				"SunCost": 125,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"Toughness": 190,
+				"EatDPS": 100,
+				"WavePointCost": 400,
+				"Weight": 4000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors": [
+					"modern_armor2"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"candy_gargantuar"
+			],
+			"objdata": {
+				"SunCost": 600,
+				"ZombieSort": "Gargantuar",
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeEnlightenedBySolarSage": true,
+				"CannotBeGrabbedByPtero": true,
+				"CannotChangeLaneByPowerToss": true,
+				"CannotBeFlickedByPowerToss": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeSwallowedByChomper": true,
+				"CannotCarryPlantfoodsInWaves": true,
+				"SmashDamage": 1500,
+				"WalkSPS": 0.24,
+				"EatDPS": 100,
+				"Toughness": 3600,
+				"LivesInDeepWater": true,
+				"NormalDeathWhenMowed": true,
+				"WavePointCost": 1500,
+				"Weight": 3000,
+				"ImpType": "tutorial_imp",
+				"HitRect": "RTID(GargantuarHitRect@RectangleProps)",
+				"AttackRect": "RTID(GargantuarAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"magma_basic"
+			],
+			"objdata": {
+				"SunCost": 50,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"WavePointCost": 100,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"magma_armor1"
+			],
+			"objdata": {
+				"SunCost": 75,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"WavePointCost": 200,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors": [
+					"egypt_armor1"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"magma_explorer"
+			],
+			"objdata": {
+				"SunCost": 125,
+				"CannotBeCarriedByFanStorm": true,
+				"WalkSPS": 0.25,
+				"EatDPS": 100,
+				"FireDPS": 1000,
+				"Toughness": 250,
+				"WavePointCost": 250,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"HitRectWithFire": "RTID(ExplorerWithFireHitRect@RectangleProps)",
+				"AttackRectWithFire": "RTID(ExplorerWithFireAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"magma_gargantuar"
+			],
+			"objdata": {
+				"SunCost": 600,
+				"ZombieSort": "Gargantuar",
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeEnlightenedBySolarSage": true,
+				"CannotBeGrabbedByPtero": true,
+				"CannotChangeLaneByPowerToss": true,
+				"CannotBeFlickedByPowerToss": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeSwallowedByChomper": true,
+				"LivesInDeepWater": true,
+				"SmashDamage": 1500,
+				"CannotCarryPlantfoodsInWaves": true,
+				"EatDPS": 100,
+				"Toughness": 3600,
+				"WalkSPS": 0.24,
+				"NormalDeathWhenMowed": true,
+				"ChanceToPharaoh": 0.75,
+				"ImpType": "egypt_imp",
+				"WavePointCost": 1500,
+				"Weight": 3000,
+				"HitRect": "RTID(GargantuarHitRect@RectangleProps)",
+				"AttackRect": "RTID(GargantuarAttackRect@RectangleProps)",
+				"PharaohTypes": [
+					"mummy"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"deep_basic"
+			],
+			"objdata": {
+				"SunCost": 50,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"WavePointCost": 100,
+				"Weight": 1000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"deep_armor1"
+			],
+			"objdata": {
+				"SunCost": 75,
+				"ZombieSort": "Normal",
+				"WalkSPS": 0.185,
+				"Toughness": 190,
+				"EatDPS": 100,
+				"WavePointCost": 200,
+				"Weight": 3000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors": [
+					"pirate_armor1"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"deep_armor4"
+			],
+			"objdata": {
+				"SunCost": 200,
+				"ZombieSort": "Normal",
+				"CannotCarryPlantfoodsInWaves": true,
+				"WalkSPS": 0.185,
+				"EatDPS": 100,
+				"Toughness": 190,
+				"WavePointCost": 700,
+				"Weight": 4000,
+				"HitRect": "RTID(CommonHitRect@RectangleProps)",
+				"AttackRect": "RTID(CommonAttackRect@RectangleProps)",
+				"StartingArmors": [
+					"pirate_armor4"
+				]
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"deep_gargantuar"
+			],
+			"objdata": {
+				"SunCost": 600,
+				"ZombieSort": "Gargantuar",
+				"CannotBeEnlightenedBySolarSage": true,
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeGrabbedByPtero": true,
+				"CannotChangeLaneByPowerToss": true,
+				"CannotBeFlickedByPowerToss": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeSwallowedByChomper": true,
+				"CannotCarryPlantfoodsInWaves": true,
+				"SmashDamage": 1500,
+				"LivesInDeepWater": true,
+				"WalkSPS": 0.24,
+				"EatDPS": 100,
+				"Toughness": 3600,
+				"NormalDeathWhenMowed": true,
+				"WavePointCost": 1500,
+				"Weight": 3000,
+				"ImpType": "pirate_imp",
+				"HitRect": "RTID(GargantuarHitRect@RectangleProps)",
+				"AttackRect": "RTID(GargantuarAttackRect@RectangleProps)"
+			}
 		}
 	]
 }

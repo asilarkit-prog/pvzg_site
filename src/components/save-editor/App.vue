@@ -264,6 +264,39 @@
                                 </div>
                             </div>
                         </section>
+                        <section v-if="activeSection === 'cheats'" class="editor-section" id="save-section-cheats">
+                            <div v-if="!cheatMenuUnlocked" class="daily-card cheat-lock">
+                                <div class="daily-card-title">{{ t('cheat menu locked') }}</div>
+                                <p class="cheat-figures">
+                                    <span>{{ t('cheat menu price', { price: cheatPrice }) }}</span>
+                                    <span>{{ t('cheat menu balance', { coins: cheatCoins }) }}</span>
+                                </p>
+                                <div class="daily-actions">
+                                    <a-popconfirm :title="t('unlock cheat menu question', { price: cheatPrice })"
+                                        :ok-text="t('unlock')" :cancel-text="t('cancel')" :disabled="!canBuyCheatMenu"
+                                        @confirm="unlockCheatMenu">
+                                        <a-button type="primary" :disabled="!canBuyCheatMenu">
+                                            {{ t('unlock cheat menu', { price: cheatPrice }) }}
+                                        </a-button>
+                                    </a-popconfirm>
+                                    <span v-if="!canBuyCheatMenu" class="daily-card-note">
+                                        {{ t('cheat menu shortfall', { amount: cheatShortfall }) }}
+                                    </span>
+                                </div>
+                            </div>
+                            <template v-else>
+                                <p class="daily-card-note cheat-note">{{ t('cheat menu session note') }}</p>
+                                <div class="daily-grid">
+                                    <div v-for="cheat in cheatDefinitions" :key="cheat.id" class="daily-card">
+                                        <div class="daily-card-title">{{ t('cheat ' + cheat.id) }}</div>
+                                        <span class="daily-card-note">{{ t('cheat ' + cheat.id + ' note', { max: cheatMax }) }}</span>
+                                        <div class="daily-actions">
+                                            <a-button type="primary" @click="applyCheat(cheat.id)">{{ t('apply cheat') }}</a-button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </template>
+                        </section>
                         <section v-if="activeSection === 'advanced'" class="editor-section" id="save-section-advanced">
                             <div class="section-subheading"><h4>{{ t('features') }}</h4></div>
                             <div class="switch-list" v-if="archiveData.features">
@@ -309,7 +342,7 @@
 import { ref, computed, inject, watch } from 'vue'
 import { ClientOnly } from 'vuepress/client'
 import { message, theme } from 'ant-design-vue'
-import { DeleteOutlined, FileAddOutlined, SaveOutlined, UploadOutlined, WalletOutlined, AppstoreOutlined, ExperimentOutlined, GlobalOutlined, GiftOutlined, CalendarOutlined, SettingOutlined } from '@ant-design/icons-vue'
+import { DeleteOutlined, FileAddOutlined, SaveOutlined, UploadOutlined, WalletOutlined, AppstoreOutlined, ExperimentOutlined, GlobalOutlined, GiftOutlined, CalendarOutlined, SettingOutlined, ThunderboltOutlined } from '@ant-design/icons-vue'
 import { useI18n } from 'vue-i18n'
 import JSON5 from 'json5'
 
@@ -324,7 +357,9 @@ import versionJson from '../version.json'
 import GardenEditor from './GardenEditor.vue';
 import gardenLayout from './garden-layout.json';
 import { plantFeaturesJson } from '../game-data/plants';
+import { isCustomPlant } from '../game-data/custom-content';
 import { validateSave, gardenIssues, diffSave } from './save-state.mjs';
+import { CHEAT_MENU_PRICE, MAX_CURRENCY, canAffordCheatMenu, buyCheatMenu, cheatDefinitions, coinBalance, runCheat } from './cheat-menu.mjs';
 
 import type { ArchiveData } from './types';
 
@@ -343,14 +378,14 @@ const i18nLanguage = inject('i18nLanguage', 'en');
 const plantMap = getPlantIdMap(i18nLanguage);
 
 // 植物下拉选项（按 ID 顺序，value = codename）
-const plantOptions = Object.values(plantMap).map((p: any) => ({
+const plantOptions = Object.values(plantMap).filter((p: any) => !isCustomPlant(p.codename)).map((p: any) => ({
     value: p.codename as string,
     label: (p.name || p.enName) as string,
 }));
 
 // codename → Plant 反查表（用于显示中文名/英文名）
 const plantCodenameMap: Record<string, any> = Object.fromEntries(
-    Object.values(plantMap).map((p: any) => [p.codename, p])
+    Object.values(plantMap).filter((p: any) => !isCustomPlant(p.codename)).map((p: any) => [p.codename, p])
 );
 
 // 植物搜索过滤（支持中文名和 codename）
@@ -367,13 +402,14 @@ const worldCodenames = [
     'epic_egypt', 'epic_pirate', 'epic_cowboy', 'epic_future', 'epic_dark',
     'epic_beach', 'epic_iceage', 'epic_lostcity', 'epic_eighties', 'epic_dino',
     'epic_modern', 'epic_kongfu',
-    'sky', 'epic_sky'
+    'sky', 'epic_sky',
+    'candyland', 'volcano', 'deepsea'
 ];
 const worldAmount = worldCodenames.length;
 
 // 游戏版本 & 升级特性列表
 const gameVersion = versionJson.gameVersion;
-const gardenFeatures = Object.fromEntries(plantFeaturesJson.PLANTS.map(plant => [plant.CODENAME, plant]));
+const gardenFeatures = Object.fromEntries(plantFeaturesJson.PLANTS.filter(plant => !isCustomPlant(plant.CODENAME)).map(plant => [plant.CODENAME, plant]));
 const upgradeList = upgradeJson.UPGRADES;
 const trophyList = trophyJson.TROPHIES;
 
@@ -506,8 +542,10 @@ const sections = [
     { id: 'worlds', label: 'world unlock', icon: GlobalOutlined },
     { id: 'upgrades', label: 'upgrades', icon: GiftOutlined },
     { id: 'daily', label: 'daily state', icon: CalendarOutlined },
-    { id: 'advanced', label: 'features', icon: SettingOutlined }
+    { id: 'advanced', label: 'features', icon: SettingOutlined },
+    { id: 'cheats', label: 'cheat menu', icon: ThunderboltOutlined }
 ];
+const cheatMenuUnlocked = ref(false);
 
 const originalData = ref<Record<string, any>>({});
 const history = ref<string[]>([]);
@@ -519,6 +557,7 @@ const beginSession = (original: Record<string, any>) => {
     originalData.value = JSON.parse(JSON.stringify(original));
     history.value = [];
     activeSection.value = 'basic';
+    cheatMenuUnlocked.value = false;
     lastSnapshot = snapshot();
     validationErrors.value = [];
 };
@@ -798,6 +837,32 @@ const resetArcadeDaily = () => {
     arcade.gem_today = 0;
     archiveData.value.arcade_plant_decoding = arcade;
     message.success(t('arcade daily reset'));
+};
+
+// 作弊菜单：解锁价格从当前存档的金币中扣除，直到导入、新建或清空存档前保持解锁
+const formatCount = (value: number) => value.toLocaleString(i18nLanguage);
+const cheatPrice = computed(() => formatCount(CHEAT_MENU_PRICE));
+const cheatMax = computed(() => formatCount(MAX_CURRENCY));
+const cheatCoins = computed(() => formatCount(coinBalance(archiveData.value)));
+const canBuyCheatMenu = computed(() => canAffordCheatMenu(archiveData.value));
+const cheatShortfall = computed(() => formatCount(Math.max(0, CHEAT_MENU_PRICE - coinBalance(archiveData.value))));
+const officialPlantCodenames = plantOptions.map(option => option.value);
+
+const unlockCheatMenu = () => {
+    const result = buyCheatMenu(archiveData.value);
+    if (!result.ok) {
+        message.error(t('cheat menu shortfall', { amount: formatCount(result.shortfall) }));
+        return;
+    }
+    cheatMenuUnlocked.value = true;
+    message.success(t('cheat menu unlocked'));
+};
+
+const applyCheat = (id: string) => {
+    if (!cheatMenuUnlocked.value) return;
+    const changed = runCheat(id, archiveData.value, { plantCodenames: officialPlantCodenames, worldCount: worldAmount });
+    if (changed) message.success(t('cheat applied', { count: changed }));
+    else message.info(t('cheat nothing'));
 };
 
 // 保存存档（将 archiveData 与 otherData 合并后下载，保留所有原始字段）

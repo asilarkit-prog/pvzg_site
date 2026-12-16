@@ -6064,6 +6064,283 @@
 				"Disabled": "PrimalBrainflower",
 				"Plant": "PrimalBrainflower"
 			}
+		},
+		{
+			"ID": 241,
+			"_CARDSPRITENAME": "gumdrop_shooter",
+			"CODENAME": "gumdrop_shooter",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(gumdrop_shooter@PlantAlmanac)",
+			"PROPS": "RTID(gumdrop_shooter@PlantProps)",
+			"NAME": {
+				"en": "Gumdrop Shooter",
+				"zh": "软糖射手"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Peashooter",
+				"Plant": "Peashooter"
+			}
+		},
+		{
+			"ID": 242,
+			"_CARDSPRITENAME": "lollipop_lobber",
+			"CODENAME": "lollipop_lobber",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(lollipop_lobber@PlantAlmanac)",
+			"PROPS": "RTID(lollipop_lobber@PlantProps)",
+			"NAME": {
+				"en": "Lollipop Lobber",
+				"zh": "棒棒糖投手"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "CabbagePult",
+				"Plant": "CabbagePult"
+			}
+		},
+		{
+			"ID": 243,
+			"_CARDSPRITENAME": "jellybean_wall",
+			"CODENAME": "jellybean_wall",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(jellybean_wall@PlantAlmanac)",
+			"PROPS": "RTID(jellybean_wall@PlantProps)",
+			"NAME": {
+				"en": "Jellybean Wall",
+				"zh": "软糖坚果墙"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Wallnut",
+				"Plant": "Wallnut"
+			}
+		},
+		{
+			"ID": 244,
+			"_CARDSPRITENAME": "sugarbloom",
+			"CODENAME": "sugarbloom",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(sugarbloom@PlantAlmanac)",
+			"PROPS": "RTID(sugarbloom@PlantProps)",
+			"NAME": {
+				"en": "Sugarbloom",
+				"zh": "糖霜向日葵"
+			},
+			"TAGS": [
+				"plant",
+				"sunProducer"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Sunflower",
+				"Plant": "Sunflower"
+			}
+		},
+		{
+			"ID": 245,
+			"_CARDSPRITENAME": "magma_pea",
+			"CODENAME": "magma_pea",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 3,
+			"ALMANAC": "RTID(magma_pea@PlantAlmanac)",
+			"PROPS": "RTID(magma_pea@PlantProps)",
+			"NAME": {
+				"en": "Magma Pea",
+				"zh": "熔岩豌豆"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "FirePeashooter",
+				"Plant": "FirePeashooter"
+			}
+		},
+		{
+			"ID": 246,
+			"_CARDSPRITENAME": "obsidian_nut",
+			"CODENAME": "obsidian_nut",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 2,
+			"ALMANAC": "RTID(obsidian_nut@PlantAlmanac)",
+			"PROPS": "RTID(obsidian_nut@PlantProps)",
+			"NAME": {
+				"en": "Obsidian Nut",
+				"zh": "黑曜石坚果"
+			},
+			"TAGS": [
+				"amphibious"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Tallnut",
+				"Plant": "Tallnut"
+			}
+		},
+		{
+			"ID": 247,
+			"_CARDSPRITENAME": "cinder_marigold",
+			"CODENAME": "cinder_marigold",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 0,
+			"ALMANAC": "RTID(cinder_marigold@PlantAlmanac)",
+			"PROPS": "RTID(cinder_marigold@PlantProps)",
+			"NAME": {
+				"en": "Cinder Marigold",
+				"zh": "余烬金盏花"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "MariGold",
+				"Plant": "MariGold"
+			}
+		},
+		{
+			"ID": 248,
+			"_CARDSPRITENAME": "lava_melon",
+			"CODENAME": "lava_melon",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 3,
+			"ALMANAC": "RTID(lava_melon@PlantAlmanac)",
+			"PROPS": "RTID(lava_melon@PlantProps)",
+			"NAME": {
+				"en": "Lava Melon",
+				"zh": "熔岩西瓜投手"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "MelonPult",
+				"Plant": "MelonPult"
+			}
+		},
+		{
+			"ID": 249,
+			"_CARDSPRITENAME": "pearl_pea",
+			"CODENAME": "pearl_pea",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(pearl_pea@PlantAlmanac)",
+			"PROPS": "RTID(pearl_pea@PlantProps)",
+			"NAME": {
+				"en": "Pearl Pea",
+				"zh": "珍珠豌豆"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "SnowPea",
+				"Plant": "SnowPea"
+			}
+		},
+		{
+			"ID": 250,
+			"_CARDSPRITENAME": "coral_wall",
+			"CODENAME": "coral_wall",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(coral_wall@PlantAlmanac)",
+			"PROPS": "RTID(coral_wall@PlantProps)",
+			"NAME": {
+				"en": "Coral Wall",
+				"zh": "珊瑚墙"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Wallnut",
+				"Plant": "Wallnut"
+			}
+		},
+		{
+			"ID": 251,
+			"_CARDSPRITENAME": "anglerchomp",
+			"CODENAME": "anglerchomp",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(anglerchomp@PlantAlmanac)",
+			"PROPS": "RTID(anglerchomp@PlantProps)",
+			"NAME": {
+				"en": "Anglerchomp",
+				"zh": "鮟鱇大嘴花"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Chomper",
+				"Plant": "Chomper"
+			}
+		},
+		{
+			"ID": 252,
+			"_CARDSPRITENAME": "glowfin_lantern",
+			"CODENAME": "glowfin_lantern",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 3,
+			"ALMANAC": "RTID(glowfin_lantern@PlantAlmanac)",
+			"PROPS": "RTID(glowfin_lantern@PlantProps)",
+			"NAME": {
+				"en": "Glowfin Lantern",
+				"zh": "荧鳍灯笼"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Plantern",
+				"Plant": "Plantern"
+			}
 		}
 	],
 	"SEEDCHOOSERDEFAULTORDER": [
@@ -6254,7 +6531,19 @@
 		"filamint",
 		"enchantmint",
 		"concealmint",
-		"containmint"
+		"containmint",
+		"gumdrop_shooter",
+		"lollipop_lobber",
+		"jellybean_wall",
+		"sugarbloom",
+		"magma_pea",
+		"obsidian_nut",
+		"cinder_marigold",
+		"lava_melon",
+		"pearl_pea",
+		"coral_wall",
+		"anglerchomp",
+		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
 		"dragonbabybruit"
@@ -6497,6 +6786,18 @@
 		"filamint",
 		"enchantmint",
 		"concealmint",
-		"containmint"
+		"containmint",
+		"gumdrop_shooter",
+		"lollipop_lobber",
+		"jellybean_wall",
+		"sugarbloom",
+		"magma_pea",
+		"obsidian_nut",
+		"cinder_marigold",
+		"lava_melon",
+		"pearl_pea",
+		"coral_wall",
+		"anglerchomp",
+		"glowfin_lantern"
 	]
 }

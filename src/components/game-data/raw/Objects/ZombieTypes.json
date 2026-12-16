@@ -4765,6 +4765,138 @@
 				"Properties": "RTID(zombossmech_dino2@ZombieProps)",
 				"ZombieBasedOn": "zombossmech_dino2"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"candy_basic"
+			],
+			"objdata": {
+				"Properties": "RTID(candy_basic@ZombieProps)",
+				"ZombieBasedOn": "tutorial"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"candy_armor1"
+			],
+			"objdata": {
+				"Properties": "RTID(candy_armor1@ZombieProps)",
+				"ZombieBasedOn": "tutorial_armor1"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"candy_armor2"
+			],
+			"objdata": {
+				"Properties": "RTID(candy_armor2@ZombieProps)",
+				"ZombieBasedOn": "tutorial_armor2"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"candy_gargantuar"
+			],
+			"objdata": {
+				"Properties": "RTID(candy_gargantuar@ZombieProps)",
+				"ZombieBasedOn": "tutorial_gargantuar"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"magma_basic"
+			],
+			"objdata": {
+				"Properties": "RTID(magma_basic@ZombieProps)",
+				"ZombieBasedOn": "mummy"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"magma_armor1"
+			],
+			"objdata": {
+				"Properties": "RTID(magma_armor1@ZombieProps)",
+				"ZombieBasedOn": "mummy_armor1"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"magma_explorer"
+			],
+			"objdata": {
+				"Properties": "RTID(magma_explorer@ZombieProps)",
+				"ZombieBasedOn": "explorer"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"magma_gargantuar"
+			],
+			"objdata": {
+				"Properties": "RTID(magma_gargantuar@ZombieProps)",
+				"ZombieBasedOn": "egypt_gargantuar"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"deep_basic"
+			],
+			"objdata": {
+				"Properties": "RTID(deep_basic@ZombieProps)",
+				"ZombieBasedOn": "pirate"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"deep_armor1"
+			],
+			"objdata": {
+				"Properties": "RTID(deep_armor1@ZombieProps)",
+				"ZombieBasedOn": "pirate_armor1"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"deep_armor4"
+			],
+			"objdata": {
+				"Properties": "RTID(deep_armor4@ZombieProps)",
+				"ZombieBasedOn": "pirate_armor4"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"deep_gargantuar"
+			],
+			"objdata": {
+				"Properties": "RTID(deep_gargantuar@ZombieProps)",
+				"ZombieBasedOn": "pirate_gargantuar"
+			}
 		}
 	]
 }
