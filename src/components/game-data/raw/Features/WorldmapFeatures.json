@@ -1262,6 +1262,15 @@
 			],
 			"STARTINGLEVELS": [],
 			"LEVELS": []
+		},
+		{
+			"DIFFICULTY": 3,
+			"CODENAME": "heian",
+			"RESNAME": "Heian",
+			"EPIC_TARGET": "epic",
+			"PLANTS": [],
+			"STARTINGLEVELS": [],
+			"LEVELS": []
 		}
 	]
 }

@@ -16,6 +16,7 @@ const WORLD_BACKGROUND_FILES: Record<string, string> = {
   candyland: 'candyland',
   volcano: 'volcano',
   deepsea: 'deepsea',
+  heian: 'heian',
   water: 'beach_watered',
   epic: 'epic',
   market: 'market',
