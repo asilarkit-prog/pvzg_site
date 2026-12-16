@@ -17069,6 +17069,37 @@
 				"HitRect": "RTID(CommonHitRect@RectangleProps)",
 				"AttackRect": "RTID(CommonAttackRect@RectangleProps)"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieProperties",
+			"aliases": [
+				"nightmare_plus"
+			],
+			"objdata": {
+				"SunCost": 600,
+				"ZombieSort": "Gargantuar",
+				"CannotBeTransformedByWitchHazel": true,
+				"CannotBeEnlightenedBySolarSage": true,
+				"CannotBeGrabbedByPtero": true,
+				"CannotChangeLaneByPowerToss": true,
+				"CannotBeFlickedByPowerToss": true,
+				"CannotBeDraggedByTangleKelp": true,
+				"CannotBeTossedByCitron": true,
+				"CannotBeSwallowedByChomper": true,
+				"CannotCarryPlantfoodsInWaves": true,
+				"SmashDamage": 1500,
+				"WalkSPS": 0.08,
+				"EatDPS": 100,
+				"Toughness": 999999999,
+				"LivesInDeepWater": true,
+				"NormalDeathWhenMowed": true,
+				"WavePointCost": 1500,
+				"Weight": 3000,
+				"ImpType": "tutorial_imp",
+				"HitRect": "RTID(GargantuarHitRect@RectangleProps)",
+				"AttackRect": "RTID(GargantuarAttackRect@RectangleProps)"
+			}
 		}
 	]
 }

@@ -4908,6 +4908,17 @@
 				"Properties": "RTID(quarter_pusher@ZombieProps)",
 				"ZombieBasedOn": "tutorial"
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "ZombieType",
+			"aliases": [
+				"nightmare_plus"
+			],
+			"objdata": {
+				"Properties": "RTID(nightmare_plus@ZombieProps)",
+				"ZombieBasedOn": "tutorial_gargantuar"
+			}
 		}
 	]
 }

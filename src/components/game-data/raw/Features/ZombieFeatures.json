@@ -5050,6 +5050,18 @@
         "en": "Arcade Zombie",
         "zh": "街机僵尸"
       }
+    },
+    {
+      "_CARDSPRITENAME": "nightmareplus",
+      "CODENAME": "nightmare_plus",
+      "OBTAINWORLD": "epic",
+      "ALMANAC": "RTID(nightmare_plus@ZombieAlmanac)",
+      "PROPS": "RTID(nightmare_plus@ZombieProps)",
+      "RES": "Gargantuar",
+      "NAME": {
+        "en": "Nightmare+ Zombie",
+        "zh": "噩梦+僵尸"
+      }
     }
   ],
   "ALMANAC": [
@@ -5301,6 +5313,7 @@
     "deep_armor1",
     "deep_armor4",
     "deep_gargantuar",
-    "quarter_pusher"
+    "quarter_pusher",
+    "nightmare_plus"
   ]
 }
