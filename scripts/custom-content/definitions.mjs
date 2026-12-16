@@ -349,4 +349,19 @@ export const zombies = [
     chat: { en: 'Arcade Zombie insists the cabinet is just heavy. The cabinet insists it is a cabinet.', zh: '街机僵尸坚称机台只是很重。机台坚称自己就是个机台。' },
     props: {}, art: 'placeholder',
   },
+  {
+    codename: 'nightmare_plus', base: 'tutorial_gargantuar', world: 'epic', sprite: 'nightmareplus',
+    name: { en: 'Nightmare+ Zombie', zh: '噩梦+僵尸' },
+    intro: { en: 'A red zombie that walks at top speed and cannot be worn down. It is a boss, and it is not impressed by your garden.', zh: '一只红色僵尸，以最快速度行走，无法被磨掉血量。它是个首领，对你的花园毫无兴趣。' },
+    chat: { en: 'Nightmare+ Zombie has been running since the first wave. Nobody has checked whether it is tired. It is not.', zh: '噩梦+僵尸从第一波开始就一直在跑。没人查过它累不累。它不累。' },
+    props: { Toughness: 999999999, WalkSPS: 0.08 },
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Walks at maximum speed. Infinite health. Boss fight. Drops 90 gems.',
+        zh: '以最快速度行走。无限血量。首领战。掉落 90 颗宝石。',
+      },
+    }],
+    art: 'placeholder',
+  },
 ];
