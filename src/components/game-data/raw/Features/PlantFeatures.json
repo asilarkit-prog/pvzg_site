@@ -6390,6 +6390,30 @@
 		},
 		{
 			"ID": 255,
+			"_CARDSPRITENAME": "pult_shroom",
+			"CODENAME": "pult_shroom",
+			"OBTAINWORLD": "dark",
+			"BOOST": 2,
+			"ALMANAC": "RTID(pult_shroom@PlantAlmanac)",
+			"PROPS": "RTID(pult_shroom@PlantProps)",
+			"NAME": {
+				"en": "Pult-shroom",
+				"zh": "投掷菇"
+			},
+			"TAGS": [
+				"plant",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "PuffShroom",
+				"Plant": "PuffShroom"
+			}
+		},
+		{
+			"ID": 256,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6615,6 +6639,7 @@
 		"rhubarbarian",
 		"cob_cannon",
 		"pea_err",
+		"pult_shroom",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6873,6 +6898,7 @@
 		"rhubarbarian",
 		"cob_cannon",
 		"pea_err",
+		"pult_shroom",
 		"glowfin_lantern"
 	]
 }

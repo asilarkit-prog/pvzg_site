@@ -12999,6 +12999,75 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantAlmanacProperties",
 			"aliases": [
+				"pult_shroom"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "SUNCOST"
+					},
+					{
+						"TYPE": "RECHARGE"
+					},
+					{
+						"TYPE": "TOUGHNESS"
+					},
+					{
+						"TYPE": "DAMAGE",
+						"VALUE": 20
+					},
+					{
+						"TYPE": "RANGE",
+						"SORT": {
+							"en": "3 Tiles",
+							"zh": "3 格"
+						}
+					},
+					{
+						"TYPE": "SPECIAL",
+						"SORT": {
+							"en": "Lifespan",
+							"zh": "生命周期"
+						}
+					},
+					{
+						"TYPE": "FAMILY"
+					}
+				],
+				"Introduction": {
+					"en": "Pult-shroom is a puff-shroom that learned to lob. It hurls spores in a high arc over the front rows and drops them on whoever is standing too close.",
+					"zh": "投掷菇是学会投掷的小喷菇。它把孢子高高抛过前排，落在站得太近的僵尸身上。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "Lobs spores over the front rows and hits zombies in the back.",
+							"zh": "将孢子投掷过前排，击中后方的僵尸。"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Pult-shroom used to be too short to reach anyone. Now he lobs over the whole lane and is impossible to be humble about.",
+					"zh": "投掷菇以前矮得够不着任何僵尸。现在他能越过整条路线投掷，谦虚起来可真难。"
+				},
+				"BriefIntroduction": {
+					"en": "Lobs spores over the lane",
+					"zh": "越过前排投掷孢子"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantAlmanacProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

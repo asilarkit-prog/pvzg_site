@@ -174,6 +174,28 @@ export const plants = [
     art: 'placeholder',
   },
   {
+    codename: 'pult_shroom', base: 'puffshroom', world: 'dark',
+    name: { en: 'Pult-shroom', zh: '投掷菇' },
+    brief: { en: 'Lobs spores over the lane', zh: '越过前排投掷孢子' },
+    intro: {
+      en: 'Pult-shroom is a puff-shroom that learned to lob. It hurls spores in a high arc over the front rows and drops them on whoever is standing too close.',
+      zh: '投掷菇是学会投掷的小喷菇。它把孢子高高抛过前排，落在站得太近的僵尸身上。',
+    },
+    chat: {
+      en: 'Pult-shroom used to be too short to reach anyone. Now he lobs over the whole lane and is impossible to be humble about.',
+      zh: '投掷菇以前矮得够不着任何僵尸。现在他能越过整条路线投掷，谦虚起来可真难。',
+    },
+    props: { SunCost: 75 },
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Lobs spores over the front rows and hits zombies in the back.',
+        zh: '将孢子投掷过前排，击中后方的僵尸。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },
