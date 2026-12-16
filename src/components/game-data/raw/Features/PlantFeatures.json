@@ -6321,6 +6321,29 @@
 		},
 		{
 			"ID": 252,
+			"_CARDSPRITENAME": "rhubarbarian",
+			"CODENAME": "rhubarbarian",
+			"OBTAINWORLD": "iceage",
+			"BOOST": 3,
+			"ALMANAC": "RTID(rhubarbarian@PlantAlmanac)",
+			"PROPS": "RTID(rhubarbarian@PlantProps)",
+			"NAME": {
+				"en": "Rhubarbarian",
+				"zh": "大黄战士"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "BonkChoy",
+				"Plant": "BonkChoy"
+			}
+		},
+		{
+			"ID": 253,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6543,6 +6566,7 @@
 		"pearl_pea",
 		"coral_wall",
 		"anglerchomp",
+		"rhubarbarian",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6798,6 +6822,7 @@
 		"pearl_pea",
 		"coral_wall",
 		"anglerchomp",
+		"rhubarbarian",
 		"glowfin_lantern"
 	]
 }

@@ -2546,6 +2546,17 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantType",
 			"aliases": [
+				"rhubarbarian"
+			],
+			"objdata": {
+				"PlantBasedOn": "bonkchoy",
+				"Properties": "RTID(rhubarbarian@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

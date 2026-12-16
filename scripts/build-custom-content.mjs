@@ -67,7 +67,8 @@ for (const key of ['plantTypes', 'plantProps', 'plantAlmanac', 'zombieTypes', 'z
 const plantCodenames = new Set(plants.map((plant) => plant.codename));
 const zombieCodenames = new Set(zombies.map((zombie) => zombie.codename));
 const worldCodenames = new Set(worlds.map((world) => world.codename));
-const knownWorlds = new Set(worlds.map((world) => world.codename));
+// Entries may use a custom world or an existing official one (e.g. iceage).
+const knownWorlds = new Set([...worlds.map((world) => world.codename), ...files.worldmaps.data.WORLDMAPS.map((world) => world.CODENAME)]);
 
 // Drop earlier custom feature entries (they have no marker, so match by codename).
 const plantFeatures = files.plantFeatures.data;
@@ -165,6 +166,15 @@ zombies.forEach((zombie) => {
   });
   zombieFeatures.ALMANAC.push(zombie.codename);
 });
+
+// Existing worlds list their plants too: drop earlier custom plants there, then add the current ones.
+for (const world of files.worldmaps.data.WORLDMAPS) {
+  if (Array.isArray(world.PLANTS)) world.PLANTS = removeCodenames(world.PLANTS, plantCodenames);
+}
+for (const plant of plants) {
+  const world = files.worldmaps.data.WORLDMAPS.find((entry) => entry.CODENAME === plant.world);
+  if (world && Array.isArray(world.PLANTS) && !world.PLANTS.includes(plant.codename)) world.PLANTS.push(plant.codename);
+}
 
 for (const world of worlds) {
   files.worldmaps.data.WORLDMAPS.push({

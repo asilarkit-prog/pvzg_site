@@ -48,6 +48,18 @@ def recolor(image, palette, mix):
     return Image.fromarray(out, "RGBA")
 
 
+def placeholder_card(size, label):
+    """A neutral stand-in card. It uses none of the game's artwork, so replace it with real art later."""
+    from PIL import ImageDraw, ImageFont
+
+    card = Image.new("RGBA", size, (52, 64, 82, 255))
+    draw = ImageDraw.Draw(card)
+    draw.rounded_rectangle((6, 6, size[0] - 7, size[1] - 7), radius=18, outline=(170, 190, 215, 255), width=4)
+    font = ImageFont.load_default(size=22)
+    draw.text((size[0] / 2, size[1] / 2), "?", fill=(220, 230, 242, 255), font=font, anchor="mm")
+    return card
+
+
 def save(image, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     image.save(path, "WEBP", quality=90, method=6)
@@ -63,6 +75,10 @@ def main():
     zombie_sprite = {z["CODENAME"]: z["_CARDSPRITENAME"] for z in zombie_features}
 
     for plant in data["plants"]:
+        if plant.get("art") == "placeholder":
+            size = Image.open(PLANT_DIR / f"plants_{plant['base']}_c.webp").size
+            save(placeholder_card(size, plant["name"]["en"]), PLANT_DIR / f"plants_{plant['codename']}_c.webp")
+            continue
         source = PLANT_DIR / f"plants_{plant['base']}_c.webp"
         if not source.exists():
             sys.exit(f"missing base art: {source}")
