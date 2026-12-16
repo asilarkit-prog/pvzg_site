@@ -7028,6 +7028,256 @@
 					"Plantfood": true
 				}
 			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"bubblegum_bomb"
+			],
+			"objdata": {
+				"CannotBeSheepenedByWizard": true,
+				"Damage": 1800,
+				"Cooldown": 35,
+				"CooldownFrom": 1,
+				"SunCost": 150,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Explosive",
+				"ImmuneToBoomBox": true,
+				"ImmuneToIceblock": true,
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 1,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"caramel_mine"
+			],
+			"objdata": {
+				"ChargeTime": 14,
+				"Damage": 1800,
+				"PlantfoodChildrenCount": 2,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 25,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Explosive",
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(PotatoMineHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"candy_corner"
+			],
+			"objdata": {
+				"CabbageType": "corn",
+				"ButterType": "butter",
+				"CabbageTypePlantfood": "butter2",
+				"ThrowInterval": 2.7,
+				"ThrowIntervalAdditional": 0.15,
+				"ChanceToButter": 0.3,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 100,
+				"BeghouledCost": 1500,
+				"Toughness": 300,
+				"Family": "Lobber",
+				"MintChanceToButterFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"magma_snapdragon"
+			],
+			"objdata": {
+				"AttackInterval": 1.85,
+				"AttackIntervalAdditional": 0.15,
+				"Damage": 30,
+				"DamagePlantfood": 1800,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 225,
+				"BeghouledCost": 2000,
+				"Toughness": 300,
+				"Family": "Fire",
+				"ImmuneToIceblock": true,
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 3,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"cinder_squash"
+			],
+			"objdata": {
+				"PlantfoodSmashTime": 2,
+				"SmashTime": 1,
+				"SmashDamage": 1800,
+				"Cooldown": 20,
+				"CooldownFrom": 1,
+				"SunCost": 50,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Melee",
+				"MintDamageFactor": 3,
+				"MintIgnoringSmashTime": true,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 1,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"ember_puff"
+			],
+			"objdata": {
+				"PeaType": "puffshroom_spore",
+				"PeaTypePlantfood": "puffshroom_spore",
+				"ShootInterval": 1.35,
+				"ShootIntervalAdditional": 0.15,
+				"PlantfoodPeaCount": 30,
+				"LifeSpan": 60,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 0,
+				"BeghouledCost": 300,
+				"Toughness": 150,
+				"Family": "Poison",
+				"MintIgnoringLifeSpan": true,
+				"HitRect": "RTID(PuffShroomHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"abyss_kelp"
+			],
+			"objdata": {
+				"AquaVineBuffed": true,
+				"CannotBeDetectedByCatapult": true,
+				"Cooldown": 20,
+				"CooldownFrom": 0.75,
+				"SunCost": 25,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Melee",
+				"MaxDraggedZombieCount": 1,
+				"MaxDraggedZombieCountPlantfood": 5,
+				"DamageWhenDragFailed": 400,
+				"ImmuneToIceblock": true,
+				"MintIgnoringDragCount": true,
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"urchin_spike"
+			],
+			"objdata": {
+				"Damage": 10,
+				"ImmuneToBoomBox": true,
+				"AttackInterval": 0.5,
+				"PlantfoodDuration": 5,
+				"PlantfoodDPS": 400,
+				"PlantfoodSideDPS": 20,
+				"PlantfoodDragSPS": 3,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 100,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Sharp",
+				"MintDamageFactor": 5,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
+				"eel_reed"
+			],
+			"objdata": {
+				"ImmuneToLightningCharge": true,
+				"Damage": 10,
+				"SplashDamage": 10,
+				"SplashCount": 3,
+				"AttackInterval": 0.95,
+				"AttackIntervalAdditional": 0.1,
+				"PlantfoodDPS": 200,
+				"PlantfoodDuration": 15,
+				"Cooldown": 5,
+				"CooldownFrom": 0.5,
+				"SunCost": 125,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Electricity",
+				"RedAttackStunDuration": 0.25,
+				"CallsElectricCurrant": true,
+				"MintDamageFactor": 5,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
 		}
 	]
 }
