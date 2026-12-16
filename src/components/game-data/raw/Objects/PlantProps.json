@@ -7009,6 +7009,35 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantProperties",
 			"aliases": [
+				"rhubarbarian"
+			],
+			"objdata": {
+				"Damage": 45,
+				"DamageHeavy": 90,
+				"DamagePlantfood": 120,
+				"PlantfoodHitCount": 25,
+				"ZombieDetectorWidth": 4,
+				"TombDetectorWidth": 3,
+				"AttackInterval": 0.3,
+				"Cooldown": 60,
+				"CooldownFrom": 1,
+				"SunCost": 225,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Melee",
+				"MintDamageFactor": 3,
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

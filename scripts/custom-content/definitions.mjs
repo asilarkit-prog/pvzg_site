@@ -199,6 +199,21 @@ export const plants = [
     props: { SunCost: 150 }, palette: 'abyss', mix: 0.6,
   },
   {
+    codename: 'rhubarbarian', base: 'bonkchoy', world: 'iceage',
+    name: { en: 'Rhubarbarian', zh: '大黄战士' },
+    brief: { en: 'Punches harder than Bonk Choy', zh: '比菜问出拳更重' },
+    intro: {
+      en: 'Rhubarbarian is a rolled-up fighter from the Frostbite Caves. It punches zombies much harder than Bonk Choy does, and it does not need a reason to start.',
+      zh: '大黄战士是来自冰封洞穴的卷起来的战士。它出拳比菜问重得多，而且从不需要理由开打。',
+    },
+    chat: {
+      en: 'Rhubarbarian once punched a glacier and apologized to it. Then he punched it again, to be sure.',
+      zh: '大黄战士曾经一拳打在冰川上，还向它道了歉。然后他又补了一拳，以防万一。',
+    },
+    props: { SunCost: 225, Cooldown: 60, Damage: 45, DamageHeavy: 90, DamagePlantfood: 120 },
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },

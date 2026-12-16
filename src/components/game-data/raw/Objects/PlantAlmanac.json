@@ -12806,6 +12806,68 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantAlmanacProperties",
 			"aliases": [
+				"rhubarbarian"
+			],
+			"objdata": {
+				"Elements": [
+					{
+						"TYPE": "SUNCOST"
+					},
+					{
+						"TYPE": "RECHARGE"
+					},
+					{
+						"TYPE": "TOUGHNESS"
+					},
+					{
+						"TYPE": "DAMAGE",
+						"VALUE": 15
+					},
+					{
+						"TYPE": "RANGE",
+						"SORT": {
+							"en": "Close",
+							"zh": "接近"
+						}
+					},
+					{
+						"TYPE": "FAMILY"
+					}
+				],
+				"Introduction": {
+					"en": "Rhubarbarian is a rolled-up fighter from the Frostbite Caves. It punches zombies much harder than Bonk Choy does, and it does not need a reason to start.",
+					"zh": "大黄战士是来自冰封洞穴的卷起来的战士。它出拳比菜问重得多，而且从不需要理由开打。"
+				},
+				"Special": [
+					{
+						"NAME": {
+							"en": "Special",
+							"zh": "特点"
+						},
+						"DESCRIPTION": {
+							"en": "can attack ahead or behind",
+							"zh": "能击打身前和身后的敌人"
+						}
+					}
+				],
+				"Chat": {
+					"en": "Rhubarbarian once punched a glacier and apologized to it. Then he punched it again, to be sure.",
+					"zh": "大黄战士曾经一拳打在冰川上，还向它道了歉。然后他又补了一拳，以防万一。"
+				},
+				"BriefIntroduction": {
+					"en": "Punches harder than Bonk Choy",
+					"zh": "比菜问出拳更重"
+				},
+				"DisplayOffset": {
+					"x": 0,
+					"y": 0
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantAlmanacProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {
