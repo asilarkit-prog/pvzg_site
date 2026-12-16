@@ -236,6 +236,28 @@ export const plants = [
     art: 'placeholder',
   },
   {
+    codename: 'pea_err', base: 'peashooter', world: 'future',
+    name: { en: 'PEA.ERR', zh: '豌豆.ERR' },
+    brief: { en: 'Glitched peashooter', zh: '故障豌豆射手' },
+    intro: {
+      en: 'PEA.ERR is a peashooter with a corrupted sprite. Its animations stutter, and it flickers between peashooter variants while firing random projectiles. Nobody knows what comes out next.',
+      zh: 'PEA.ERR是一株画面损坏的豌豆射手。动画会卡顿，射击时还会在多种豌豆射手变体之间闪烁，发射随机的弹药。没人知道下一发会是什么。',
+    },
+    chat: {
+      en: 'PEA.ERR says it is not broken, just "experiencing variety". Its last bug report is still open.',
+      zh: 'PEA.ERR说它没有坏，只是“正在体验多样性”。它最后一份错误报告至今还没关闭。',
+    },
+    props: {},
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Glitched animations. Fires random projectiles and flickers into random peashooter variants.',
+        zh: '动画故障。会发射随机弹药，并闪烁成随机的豌豆射手变体。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },
