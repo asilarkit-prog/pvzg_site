@@ -2557,6 +2557,17 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantType",
 			"aliases": [
+				"cob_cannon"
+			],
+			"objdata": {
+				"PlantBasedOn": "cabbagepult",
+				"Properties": "RTID(cob_cannon@PlantProps)"
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantType",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {

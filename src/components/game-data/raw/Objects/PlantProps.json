@@ -7038,6 +7038,31 @@
 			"//": "custom content (scripts/build-custom-content.mjs)",
 			"objclass": "PlantProperties",
 			"aliases": [
+				"cob_cannon"
+			],
+			"objdata": {
+				"CabbageType": "cabbage",
+				"CabbageTypePlantfood": "cabbage_pf",
+				"ThrowInterval": 2.7,
+				"ThrowIntervalAdditional": 0.15,
+				"Cooldown": 5,
+				"CooldownFrom": 1,
+				"SunCost": 750,
+				"BeghouledCost": 1000,
+				"Toughness": 300,
+				"Family": "Lobber",
+				"HitRect": "RTID(CommonPlantHitRect@RectangleProps)",
+				"MintBoostedProps": {
+					"ResistanceMult": 1,
+					"SpeedMult": 2,
+					"Plantfood": false
+				}
+			}
+		},
+		{
+			"//": "custom content (scripts/build-custom-content.mjs)",
+			"objclass": "PlantProperties",
+			"aliases": [
 				"glowfin_lantern"
 			],
 			"objdata": {
