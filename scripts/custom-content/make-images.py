@@ -33,13 +33,13 @@ def load_definitions():
     return json.loads(out)
 
 
-def recolor(image, palette, mix):
+def recolor(image, palette, mix, contrast=1.15):
     """Map luminance onto a shadow-to-highlight gradient and blend it with the original colors."""
     rgba = np.asarray(image.convert("RGBA"), dtype=np.float32)
     rgb, alpha = rgba[..., :3], rgba[..., 3:]
     luminance = (rgb @ np.array([0.299, 0.587, 0.114], dtype=np.float32))[..., None] / 255.0
     # Stretch contrast a little so flat-looking art still reads as the new palette.
-    luminance = np.clip((luminance - 0.5) * 1.15 + 0.5, 0.0, 1.0)
+    luminance = np.clip((luminance - 0.5) * contrast + 0.5, 0.0, 1.0)
     shadow = np.array(palette["shadow"], dtype=np.float32)
     highlight = np.array(palette["highlight"], dtype=np.float32)
     mapped = shadow + (highlight - shadow) * luminance
@@ -100,7 +100,7 @@ def main():
         palette = background["palette"]
         if isinstance(palette, str):
             palette = palettes[palette]
-        save(recolor(Image.open(source), palette, background["mix"]),
+        save(recolor(Image.open(source), palette, background["mix"], background.get("contrast", 1.15)),
              BACKGROUND_DIR / f"{world['codename']}.webp")
 
 

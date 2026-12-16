@@ -27,6 +27,11 @@ export const worlds = [
     name: { en: 'Abyssal Trench', zh: '深海海沟' },
     background: { base: 'dark', palette: { shadow: [0, 8, 40], highlight: [40, 150, 190] }, mix: 0.9 },
   },
+  {
+    codename: 'heian', resname: 'Heian',
+    name: { en: 'Heian Capital', zh: '平安京' },
+    background: { base: 'dark', palette: { shadow: [30, 22, 60], highlight: [230, 180, 70] }, mix: 0.9, contrast: 1.6 },
+  },
 ];
 
 // Palettes used when recoloring art: dark tones map to `shadow`, light tones to `highlight`.

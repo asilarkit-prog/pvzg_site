@@ -403,7 +403,8 @@ const worldCodenames = [
     'epic_beach', 'epic_iceage', 'epic_lostcity', 'epic_eighties', 'epic_dino',
     'epic_modern', 'epic_kongfu',
     'sky', 'epic_sky',
-    'candyland', 'volcano', 'deepsea'
+    'candyland', 'volcano', 'deepsea',
+    'heian'
 ];
 const worldAmount = worldCodenames.length;
 
