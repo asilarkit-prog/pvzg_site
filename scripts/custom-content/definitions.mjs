@@ -214,6 +214,50 @@ export const plants = [
     art: 'placeholder',
   },
   {
+    codename: 'cob_cannon', base: 'cabbagepult', world: 'volcano',
+    name: { en: 'Cob Cannon', zh: '玉米加农炮' },
+    brief: { en: 'One-shot cob missile', zh: '一次性玉米导弹' },
+    intro: {
+      en: 'Cob Cannon is a one-use artillery piece. It launches a cob missile on its own and then rests for good.',
+      zh: '玉米加农炮是一次性的火炮。它会自行发射一枚玉米导弹，然后永久休息。',
+    },
+    chat: {
+      en: 'Cob Cannon only gets one shot, so it makes it count. It was told this is inspirational.',
+      zh: '玉米加农炮只有一次机会，所以它格外珍惜。它被告知这很励志。',
+    },
+    props: { SunCost: 750 },
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Automatically launches a cob missile before resting. Single use.',
+        zh: '休息前会自动发射一枚玉米导弹。仅可使用一次。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
+    codename: 'pea_err', base: 'peashooter', world: 'future',
+    name: { en: 'PEA.ERR', zh: '豌豆.ERR' },
+    brief: { en: 'Glitched peashooter', zh: '故障豌豆射手' },
+    intro: {
+      en: 'PEA.ERR is a peashooter with a corrupted sprite. Its animations stutter, and it flickers between peashooter variants while firing random projectiles. Nobody knows what comes out next.',
+      zh: 'PEA.ERR是一株画面损坏的豌豆射手。动画会卡顿，射击时还会在多种豌豆射手变体之间闪烁，发射随机的弹药。没人知道下一发会是什么。',
+    },
+    chat: {
+      en: 'PEA.ERR says it is not broken, just "experiencing variety". Its last bug report is still open.',
+      zh: 'PEA.ERR说它没有坏，只是“正在体验多样性”。它最后一份错误报告至今还没关闭。',
+    },
+    props: {},
+    special: [{
+      NAME: { en: 'Special', zh: '特点' },
+      DESCRIPTION: {
+        en: 'Glitched animations. Fires random projectiles and flickers into random peashooter variants.',
+        zh: '动画故障。会发射随机弹药，并闪烁成随机的豌豆射手变体。',
+      },
+    }],
+    art: 'placeholder',
+  },
+  {
     codename: 'glowfin_lantern', base: 'plantern', world: 'deepsea',
     name: { en: 'Glowfin Lantern', zh: '荧鳍灯笼' },
     brief: { en: 'Lights up the dark', zh: '照亮黑暗' },

@@ -214,7 +214,8 @@
 				"powerplant",
 				"starfruit",
 				"pinkstarfruit",
-				"applemortar"
+				"applemortar",
+				"pea_err"
 			],
 			"STARTINGLEVELS": [
 				"future1"
@@ -1240,7 +1241,8 @@
 				"magma_pea",
 				"obsidian_nut",
 				"cinder_marigold",
-				"lava_melon"
+				"lava_melon",
+				"cob_cannon"
 			],
 			"STARTINGLEVELS": [],
 			"LEVELS": []

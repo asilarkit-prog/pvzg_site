@@ -6344,6 +6344,52 @@
 		},
 		{
 			"ID": 253,
+			"_CARDSPRITENAME": "cob_cannon",
+			"CODENAME": "cob_cannon",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 2,
+			"ALMANAC": "RTID(cob_cannon@PlantAlmanac)",
+			"PROPS": "RTID(cob_cannon@PlantProps)",
+			"NAME": {
+				"en": "Cob Cannon",
+				"zh": "玉米加农炮"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "CabbagePult",
+				"Plant": "CabbagePult"
+			}
+		},
+		{
+			"ID": 254,
+			"_CARDSPRITENAME": "pea_err",
+			"CODENAME": "pea_err",
+			"OBTAINWORLD": "future",
+			"BOOST": 2,
+			"ALMANAC": "RTID(pea_err@PlantAlmanac)",
+			"PROPS": "RTID(pea_err@PlantProps)",
+			"NAME": {
+				"en": "PEA.ERR",
+				"zh": "豌豆.ERR"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Peashooter",
+				"Plant": "Peashooter"
+			}
+		},
+		{
+			"ID": 255,
 			"_CARDSPRITENAME": "glowfin_lantern",
 			"CODENAME": "glowfin_lantern",
 			"OBTAINWORLD": "deepsea",
@@ -6567,6 +6613,8 @@
 		"coral_wall",
 		"anglerchomp",
 		"rhubarbarian",
+		"cob_cannon",
+		"pea_err",
 		"glowfin_lantern"
 	],
 	"ALMANACHIDDENORDER": [
@@ -6823,6 +6871,8 @@
 		"coral_wall",
 		"anglerchomp",
 		"rhubarbarian",
+		"cob_cannon",
+		"pea_err",
 		"glowfin_lantern"
 	]
 }
