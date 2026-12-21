@@ -4,7 +4,7 @@
 // official entry aborts the run. Pass --check to verify the files are up to date without writing.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { MARKER, plants, worlds, zombies } from './custom-content/definitions.mjs';
+import { MARKER, plants, retiredPlants, worlds, zombies } from './custom-content/definitions.mjs';
 
 const checkOnly = process.argv.includes('--check');
 const rawPath = (relative) => fileURLToPath(new URL(`../src/components/game-data/raw/${relative}`, import.meta.url));
@@ -72,9 +72,10 @@ const knownWorlds = new Set(worlds.map((world) => world.codename));
 // Drop earlier custom feature entries (they have no marker, so match by codename).
 const plantFeatures = files.plantFeatures.data;
 const zombieFeatures = files.zombieFeatures.data;
-plantFeatures.PLANTS = plantFeatures.PLANTS.filter((feature) => !plantCodenames.has(feature.CODENAME));
+const droppedPlants = new Set([...plantCodenames, ...retiredPlants]);
+plantFeatures.PLANTS = plantFeatures.PLANTS.filter((feature) => !droppedPlants.has(feature.CODENAME));
 zombieFeatures.ZOMBIES = zombieFeatures.ZOMBIES.filter((feature) => !zombieCodenames.has(feature.CODENAME));
-for (const list of ['SEEDCHOOSERDEFAULTORDER', 'SANDBOX']) plantFeatures[list] = removeCodenames(plantFeatures[list], plantCodenames);
+for (const list of ['SEEDCHOOSERDEFAULTORDER', 'SANDBOX']) plantFeatures[list] = removeCodenames(plantFeatures[list], droppedPlants);
 zombieFeatures.ALMANAC = removeCodenames(zombieFeatures.ALMANAC, zombieCodenames);
 files.worldmaps.data.WORLDMAPS = files.worldmaps.data.WORLDMAPS.filter((world) => !worldCodenames.has(world.CODENAME));
 

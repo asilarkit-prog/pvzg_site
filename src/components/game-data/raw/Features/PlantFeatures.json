@@ -6341,6 +6341,221 @@
 				"Disabled": "Plantern",
 				"Plant": "Plantern"
 			}
+		},
+		{
+			"ID": 253,
+			"_CARDSPRITENAME": "bubblegum_bomb",
+			"CODENAME": "bubblegum_bomb",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 0,
+			"ALMANAC": "RTID(bubblegum_bomb@PlantAlmanac)",
+			"PROPS": "RTID(bubblegum_bomb@PlantProps)",
+			"NAME": {
+				"en": "Bubblegum Bomb",
+				"zh": "泡泡糖炸弹"
+			},
+			"TAGS": [
+				"plant",
+				"lastStandDisallowed",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "CherryBomb",
+				"Plant": "CherryBomb"
+			}
+		},
+		{
+			"ID": 254,
+			"_CARDSPRITENAME": "caramel_mine",
+			"CODENAME": "caramel_mine",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(caramel_mine@PlantAlmanac)",
+			"PROPS": "RTID(caramel_mine@PlantProps)",
+			"NAME": {
+				"en": "Caramel Mine",
+				"zh": "焦糖地雷"
+			},
+			"TAGS": [
+				"potatomine",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "solid"
+			},
+			"RES": {
+				"Disabled": "PotatoMine",
+				"Plant": "PotatoMine"
+			}
+		},
+		{
+			"ID": 255,
+			"_CARDSPRITENAME": "candy_corner",
+			"CODENAME": "candy_corner",
+			"OBTAINWORLD": "candyland",
+			"BOOST": 2,
+			"ALMANAC": "RTID(candy_corner@PlantAlmanac)",
+			"PROPS": "RTID(candy_corner@PlantProps)",
+			"NAME": {
+				"en": "Candy Corner",
+				"zh": "糖果角"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "KernelPult",
+				"Plant": "KernelPult"
+			}
+		},
+		{
+			"ID": 256,
+			"_CARDSPRITENAME": "magma_snapdragon",
+			"CODENAME": "magma_snapdragon",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 2,
+			"ALMANAC": "RTID(magma_snapdragon@PlantAlmanac)",
+			"PROPS": "RTID(magma_snapdragon@PlantProps)",
+			"NAME": {
+				"en": "Magma Snapdragon",
+				"zh": "熔岩龙草"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "SnapDragon",
+				"Plant": "SnapDragon"
+			}
+		},
+		{
+			"ID": 257,
+			"_CARDSPRITENAME": "cinder_squash",
+			"CODENAME": "cinder_squash",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 2,
+			"ALMANAC": "RTID(cinder_squash@PlantAlmanac)",
+			"PROPS": "RTID(cinder_squash@PlantProps)",
+			"NAME": {
+				"en": "Cinder Squash",
+				"zh": "余烬南瓜"
+			},
+			"TAGS": [
+				"plant",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Squash",
+				"Plant": "Squash"
+			}
+		},
+		{
+			"ID": 258,
+			"_CARDSPRITENAME": "ember_puff",
+			"CODENAME": "ember_puff",
+			"OBTAINWORLD": "volcano",
+			"BOOST": 2,
+			"ALMANAC": "RTID(ember_puff@PlantAlmanac)",
+			"PROPS": "RTID(ember_puff@PlantProps)",
+			"NAME": {
+				"en": "Ember Puff",
+				"zh": "火星小喷菇"
+			},
+			"TAGS": [
+				"plant",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "PuffShroom",
+				"Plant": "PuffShroom"
+			}
+		},
+		{
+			"ID": 259,
+			"_CARDSPRITENAME": "abyss_kelp",
+			"CODENAME": "abyss_kelp",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(abyss_kelp@PlantAlmanac)",
+			"PROPS": "RTID(abyss_kelp@PlantProps)",
+			"NAME": {
+				"en": "Abyss Kelp",
+				"zh": "深渊海带"
+			},
+			"TAGS": [
+				"aquatic",
+				"deepAquatic",
+				"losingPlant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "float",
+				"Height": 0
+			},
+			"RES": {
+				"Disabled": "TangleKelp",
+				"Plant": "TangleKelp"
+			}
+		},
+		{
+			"ID": 260,
+			"_CARDSPRITENAME": "urchin_spike",
+			"CODENAME": "urchin_spike",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(urchin_spike@PlantAlmanac)",
+			"PROPS": "RTID(urchin_spike@PlantProps)",
+			"NAME": {
+				"en": "Urchin Spike",
+				"zh": "海胆尖刺"
+			},
+			"TAGS": [
+				"spikeweed"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "Spikeweed",
+				"Plant": "Spikeweed"
+			}
+		},
+		{
+			"ID": 261,
+			"_CARDSPRITENAME": "eel_reed",
+			"CODENAME": "eel_reed",
+			"OBTAINWORLD": "deepsea",
+			"BOOST": 2,
+			"ALMANAC": "RTID(eel_reed@PlantAlmanac)",
+			"PROPS": "RTID(eel_reed@PlantProps)",
+			"NAME": {
+				"en": "Eel Reed",
+				"zh": "电鳗芦苇"
+			},
+			"TAGS": [
+				"plant"
+			],
+			"ZENGARDEN": {
+				"PlantPlace": "dirt"
+			},
+			"RES": {
+				"Disabled": "LightningReed",
+				"Plant": "LightningReed"
+			}
 		}
 	],
 	"SEEDCHOOSERDEFAULTORDER": [
@@ -6543,7 +6758,16 @@
 		"pearl_pea",
 		"coral_wall",
 		"anglerchomp",
-		"glowfin_lantern"
+		"glowfin_lantern",
+		"bubblegum_bomb",
+		"caramel_mine",
+		"candy_corner",
+		"magma_snapdragon",
+		"cinder_squash",
+		"ember_puff",
+		"abyss_kelp",
+		"urchin_spike",
+		"eel_reed"
 	],
 	"ALMANACHIDDENORDER": [
 		"dragonbabybruit"
@@ -6798,6 +7022,15 @@
 		"pearl_pea",
 		"coral_wall",
 		"anglerchomp",
-		"glowfin_lantern"
+		"glowfin_lantern",
+		"bubblegum_bomb",
+		"caramel_mine",
+		"candy_corner",
+		"magma_snapdragon",
+		"cinder_squash",
+		"ember_puff",
+		"abyss_kelp",
+		"urchin_spike",
+		"eel_reed"
 	]
 }
